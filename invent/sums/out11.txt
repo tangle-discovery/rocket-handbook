@@ -1,0 +1,4 @@
+measured: 13.8 bar out at 13.8 bar steam, 10.3 kg water per kg steam
+2015 rig losses best 22.7 bar at mixing pressure 0.50 bar, quality 0.000, steam jet 831 m/s, mixed 78 m/s
+mid best 27.4 bar at mixing pressure 0.50 bar, quality 0.000, steam jet 906 m/s, mixed 84 m/s
+good best 36.1 bar at mixing pressure 0.50 bar, quality 0.000, steam jet 982 m/s, mixed 93 m/s

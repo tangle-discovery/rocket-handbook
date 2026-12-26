@@ -1,0 +1,32 @@
+extension vacuum push at the flange: 73 kN
+ side load 10 % of bound: flange moment 38 kN m, line load 13 kN/m, per bolt of 72: 1.1 kN
+ side load 25 % of bound: flange moment 94 kN m, line load 32 kN/m, per bolt of 72: 2.7 kN
+ side load 100 % of bound: flange moment 377 kN m, line load 128 kN/m, per bolt of 72: 10.8 kN
+ M8 at 15 kN preload: 410 MPa on 36.6 mm2 ; 72 bolts clamp 1080 kN ; pitch 82 mm on a 1.88 m circle
+shell decay length sqrt(Rt) 49 mm ; free radial growth for 500 K: 7.7 mm
+ growth stopped at a cold rigid flange: bending 1.82 E alpha dT = 2397 MPa
+ same rise spread over 100 mm: bending about 458 MPa, wall turns outward by 4.43 deg = 35 % of NPR at 0.78 % per 0.1 deg
+ same rise spread over 200 mm: bending about 229 MPa, wall turns outward by 2.22 deg = 17 % of NPR at 0.78 % per 0.1 deg
+ same rise spread over 300 mm: bending about 153 MPa, wall turns outward by 1.48 deg = 12 % of NPR at 0.78 % per 0.1 deg
+ same rise spread over 500 mm: bending about 92 MPa, wall turns outward by 0.89 deg = 7 % of NPR at 0.78 % per 0.1 deg
+ 0.05 deg over the first Rt of extension = 0.12 mm
+glow of an oxidised skin (emissivity 0.85), cd/m2: {900: 0.172, 1000: 2.3, 1100: 19.7, 1200: 119.0, 1300: 553.0, 1400: 2080.0}
+ jump at NPR 172: back at 80 % = 137
+ jump at NPR 187: back at 80 % = 149
+ jump at NPR 267: back at 80 % = 213
+--- MONEY
+ contour tool, boundary layer, seeds and ranking                               300 core-h $8.25
+ cold nozzles: 20 contours, 2 closures, up and down sweeps (22 core-h each)    900 core-h $24.75
+ cold nozzles: time-accurate axisymmetric jumps, 40 at 40 core-h              1600 core-h $44.00
+ three-grid studies on 3 contours                                              400 core-h $11.00
+ flight contour search: 120 candidates at 25 core-h                           3000 core-h $82.50
+ film, conjugate wall, chemistry closures                                      400 core-h $11.00
+ shell buckling, modes, fluid-shell coupling                                   500 core-h $18.75
+ trajectory, tolerances, page tables                                            40 core-h $1.10
+ hybrid, low mode at the published NPR 45.7: 30M cells, 15 ms, 0.10 us       1 x 12.5 card-h $50.00
+ hybrid, cold jumps up: 20M, 12 ms, 0.12 us                                  4 x 5.6 card-h $88.89
+ hybrid, cold jump down: same                                                1 x 5.6 card-h $22.22
+ hybrid, flight jumps, 2 up and 1 down: 20M, 36 ms, 0.36 us                  3 x 5.6 card-h $66.67
+ film and stills                                                             1 x 10.0 card-h $40.00
+ reference and surface pictures $30
+ SUM 7140 core-h, 66.9 card-h, $499.13 ; a third spare $166.38 ; total $665.50

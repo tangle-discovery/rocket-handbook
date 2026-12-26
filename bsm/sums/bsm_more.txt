@@ -1,0 +1,36 @@
+== A Gamma^2 0.4256
+-- hot 129.5 F: c*=1525 RT0=9.898e+05 J/kg, T0 if molar mass 25: 2976 K, gas density 13.5 kg/m3
+   aft port  M=0.099 p= 1920.5 psia (13.241 MPa) T=2973 K V=109 m/s rho=13.39 kg/m3 q=79 kPa
+   throat    M=1.000 p= 1083.1 psia (7.468 MPa) T=2681 K V=1043 m/s rho=8.37 kg/m3 q=4555 kPa
+   exit      M=2.959 p=   45.9 psia (0.316 MPa) T=1516 K V=2321 m/s rho=0.63 kg/m3 q=1689 kPa
+-- cold 22.2 F: c*=1516 RT0=9.782e+05 J/kg, T0 if molar mass 25: 2941 K, gas density 11.6 kg/m3
+   aft port  M=0.099 p= 1635.2 psia (11.274 MPa) T=2938 K V=108 m/s rho=11.54 kg/m3 q=67 kPa
+   throat    M=1.000 p=  922.2 psia (6.358 MPa) T=2650 K V=1037 m/s rho=7.22 kg/m3 q=3879 kPa
+   exit      M=2.959 p=   39.1 psia (0.269 MPa) T=1498 K V=2307 m/s rho=0.54 kg/m3 q=1438 kPa
+== B 2012 NASA inputs: T0 6267.6 R=3482 K, MW 28.697 -> c*=1540 m/s; if the 6267.6 were K: 2066
+== C JSC line: 22505 lbf x 0.55 s = 12378 lbf.s (spec minimum 14000); 0.55 s would need 26727 lbf; at 22505 lbf, 14733 lbf.s takes 0.655 s; 70 F interpolation of web time 0.678 s, thrust 21768 lbf
+== D laser flux: 2100 W/cm2 = 12.84 BTU/in2 s; 16.57 BTU/in2 s = 2710 W/cm2
+== E drawing scaled: {'case_len': 23.38, 'wall': 0.5, 'Rb': 3.32, 'Rt': 5.35, 'Rc': 5.91, 'slot': 0.6, 'grain_len': 19.39, 'exit': 7.75} eps=6.14
+   drawing grain area 55.5 in2 x 19.4 in x .0614 = 66.1 lbm against 76.7 weighed; port 52.4 in2, port/throat 6.80
+== F graphite penetration sqrt(alpha t) at 0.7 s 4.7 mm, 4x=19 mm; NBR (alpha 1.1e-7) 0.28 mm; gas transit head to throat 0.6 m at 60 m/s 10 ms; acoustic round trip 1.02 ms
+== G particle size of greatest damping at 900 Hz: 9.9 um
+== G particle size of greatest damping at 2100 Hz: 6.5 um
+== G particle size of greatest damping at 3200 Hz: 5.3 um
+== H thread shear: 241133 lbf over pi*11.76 in *(engaged 1.0 in x .5) = 13.1 ksi
+== I light: 960 h x $0.0275 = $26
+== I sector: 2300 h x $0.0375 = $86
+== I plume: 4000 h x $0.0375 = $150
+== I aero: 1600 h x $0.0375 = $60
+== I gpu: 24 h x $4.0 = $96
+   pictures $25; sum $444; with 25 % spare $555
+== J retros: S-IC 75800*.541/278= 147.5 s; S-II ullage 256.7 ; S-II retro 197.3 ; S-IVB ullage 223.1 ; Ariane A 1.06 s; B 4.74 ; C 9.33
+== K 140 kft: vacuum adds pa*Ae = 674 lbf
+== L droplet 2 um: relaxation 7.2 us, throat Stokes number 0.19
+== L droplet 10 um: relaxation 179.0 us, throat Stokes number 4.70
+== M tangential tone at bore radius 85 mm: 3734 Hz; axial nozzle damping 216 per s
+== N zero failures needed for 99.865 % at 90 % confidence: 1705 ; 99.725 %: 837
+== O graphite surface compression if held: E 1.2 Msi x alpha 2.2e-6/F x 2500 F = 6600 psi
+== P hinge pin: 1 kg-class cover; torsion work per volume = tau_y*gamma: 304L 0.3 GPa x shear strain 1.0 = 300 J/cm3
+== Q split 0.35: motor 65321 kg, other parts 14085 kg, balance station 1322 in, yaw inertia 1.335e+07 kg m2; yaw rate at web end: all eight +10.3, one nose silent +4.6, one aft silent +13.4 deg/s
+== Q split 0.45: motor 65321 kg, other parts 14085 kg, balance station 1296 in, yaw inertia 1.381e+07 kg m2; yaw rate at web end: all eight +8.8, one nose silent +3.5, one aft silent +12.0 deg/s
+== Q split 0.55: motor 65321 kg, other parts 14085 kg, balance station 1270 in, yaw inertia 1.421e+07 kg m2; yaw rate at web end: all eight +7.5, one nose silent +2.4, one aft silent +10.7 deg/s

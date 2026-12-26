@@ -1,0 +1,2 @@
+fixed J 130 kN tau 0.03 tb 0.15 h0 0.8 touchdown median 1.87, 95% 2.98 m/s, impulse 22937.8 kN s, propellant at 240 s 9744.2 kg, peak 5.1 g
+ring J 40 kN tau 0.03 tb 0.20 h0 1.2 touchdown median 2.23, 95% 2.95 m/s, impulse 9188.8 kN s, propellant at 240 s 3903.5 kg, peak 6.6 g

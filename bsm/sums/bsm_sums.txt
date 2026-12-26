@@ -1,0 +1,33 @@
+== 1 throat At=7.694 in2 = 49.64 cm2
+== 2 hot: int P dt=1551 psia.s, c*=1525 m/s (5005 ft/s), Isp(action)=240.6 s, Cf(web, mean P 1932)=1.606, Cf(action)=1.547, F*WAT/Iw=1.0007, after-web impulse=20.9 %
+== 2 cold: int P dt=1553 psia.s, c*=1516 m/s (4974 ft/s), Isp(action)=238.2 s, Cf(web, mean P 1645)=1.597, Cf(action)=1.541, F*WAT/Iw=1.0006, after-web impulse=19.3 %
+== 3 temperature: d ln P/dT (1932/1645) = 0.150 %/F = 0.270 %/K; d ln t/dT = -0.172 %/F; pi_K->sigma_p=(1-n)*pi_K with n=.45: 0.0824 %/F
+== 4 Cf ideal g=1.18 eps=5.0: sea level 1.614, 140 kft 1.652, Me=2.75, pe=64.3 psia, vac gain 2.3 %
+== 4 Cf ideal g=1.18 eps=6.0: sea level 1.636, 140 kft 1.681, Me=2.88, pe=50.3 psia, vac gain 2.8 %
+== 4 Cf ideal g=1.18 eps=7.0: sea level 1.652, 140 kft 1.704, Me=2.98, pe=40.9 psia, vac gain 3.2 %
+== 4 Cf ideal g=1.22 eps=5.0: sea level 1.600, 140 kft 1.637, Me=2.82, pe=59.1 psia, vac gain 2.4 %
+== 4 Cf ideal g=1.22 eps=6.0: sea level 1.619, 140 kft 1.664, Me=2.96, pe=45.9 psia, vac gain 2.8 %
+== 4 Cf ideal g=1.22 eps=7.0: sea level 1.633, 140 kft 1.685, Me=3.07, pe=37.1 psia, vac gain 3.2 %
+== 5 plume g=1.18: lip turn to vacuum 161 deg; to 0.03 psia 77 deg; add the wall angle; pe/pa=1676
+== 5 plume g=1.22: lip turn to vacuum 135 deg; to 0.03 psia 70 deg; add the wall angle; pe/pa=1529
+== 5 plume g=1.3: lip turn to vacuum 100 deg; to 0.03 psia 59 deg; add the wall angle; pe/pa=1275
+== 6 fitted grain (N=16 slots, L=19.6 in assumed, case bore radius 5.88): bore radius 3.37 in, slot width 0.36 in, slot tip radius 5.18 in, outer web 0.70 in; r at 1500 psia hot 0.924 cold 0.841 in/s; mass 75.2 lbm; max burn distance 1.18 in
+   rms error hot 102 psi, cold 116 psi; burning area start 1633 in2; Kn=212; wetted perimeter 80 in
+   Ab(y)/Ab0: [1.0, 0.99, 0.96, 0.92, 0.89, 0.86, 0.64, 0.34, 0.2, 0.09, 0.04]
+   hot model P at t: [(0.12, 2243, 1913), (0.2, 1943, 1925), (0.35, 1945, 1950), (0.5, 1851, 1935), (0.6, 1813, 1915), (0.7, 1534, 1700), (0.75, 1263, 1230), (0.8, 937, 820), (0.9, 483, 370), (1.0, 295, 225), (1.2, 147, 102)]
+   cold model P at t: [(0.12, 1802, 1610), (0.2, 1825, 1600), (0.35, 1682, 1647), (0.5, 1595, 1659), (0.6, 1493, 1663), (0.7, 1507, 1660), (0.75, 1466, 1650), (0.8, 1347, 1600), (0.9, 962, 1000), (1.0, 552, 500), (1.2, 234, 175)]
+== 7 port area 44.4 in2, port/throat 5.76, throat/port J=0.173, aft port Mach 0.103, mass flow 99 lbm/s, flux G=2.24 lbm/s/in2 = 1573 kg/m2/s; head-to-aft static drop about 1.3 % of P; dynamic head 12 psi
+== 8 Lenoir-Robillard at the aft end t=0: alpha 2.86e-5, beta 53: added rate 4.41 mm/s on 24.9 mm/s = 17.7 %; Dh=56 mm
+== 8 Lenoir-Robillard at the aft end t=0: alpha 2.86e-5, beta 70: added rate 2.79 mm/s on 24.9 mm/s = 11.2 %; Dh=56 mm
+== 9 free volume at burnout 39.0 L, L*=7.85 m, blowdown time constant 12.3 ms; start 18.9 L, 5.9 ms
+== 10 sound speed 1083 m/s; 1L (0.55 m closed) 985 Hz; 1T at bore 80 mm 3967 Hz; 1T at full case bore 2125 Hz
+== 11 blow-off at MEOP 2220 psi on 5.88 in radius: 241133 lbf; hoop stress t=.35/.45/.50 in: [38.5, 29.5, 26.3] ksi; nozzle side load F*sin20 = 8277 lbf
+== 12 alumina: 2 % Al -> 3.78 % Al2O3; 2.91 lbm per motor, 47 lbm for sixteen
+== 13 throat wall: h=28.9 kW/m2K k=95.0: at 0.7 s 2035 K (3203 F), at 0.9 s 1439 K (2131 F), 10 mm deep 575 K
+== 13 throat wall: h=28.9 kW/m2K k=55.0: at 0.7 s 2201 K (3503 F), at 0.9 s 1566 K (2359 F), 10 mm deep 440 K
+== 13 throat wall: h=17.3 kW/m2K k=95.0: at 0.7 s 1681 K (2566 F), at 0.9 s 1193 K (1687 F), 10 mm deep 512 K
+== 13 throat wall: h=17.3 kW/m2K k=55.0: at 0.7 s 1872 K (2910 F), at 0.9 s 1330 K (1934 F), 10 mm deep 412 K
+== 14 booster: mass 79406.0 kg, slender yaw inertia 1.36e+07 kg m2; 8 motors: lateral dv=6.32 m/s, lateral accel while burning=6.94 m/s2, lateral move at 1.0 s about 3.0 m
+   cg station 1100: yaw rate at web end all eight +0.5 deg/s, one forward out -3.9, one aft out +4.7
+   cg station 1200: yaw rate at web end all eight +4.8 deg/s, one forward out -0.1, one aft out +8.5
+   cg station 1300: yaw rate at web end all eight +9.1 deg/s, one forward out +3.7, one aft out +12.3

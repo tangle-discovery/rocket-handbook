@@ -1,0 +1,20 @@
+windmill in the bell: jet power MW 43.344 pumps want kW 92.5 share % 0.21340900701365817
+thermoelectric wall: share of 1.9 MW wall heat needed % 3.8947368421052633 ; leg thickness mm at 8 MW/m2, 400 K, k 3: 0.15 ; leg resistance ohm m2 1.5e-09 two contacts at 1e-10 each side: fine; at 1e-9: 1.3333333333333335
+hydraulic ram: share of flow that can reach 40 bar from a 4 bar tank at 100 %: 0.1
+tank head: 20 m of oxygen at 4 g, bar 8.9436648
+arc top-up: 5 % more speed on 7.6 kg/s at 3400 m/s needs MW 4.502620000000002 battery kg for 260 s at 180 Wh/kg 1806.6067901234576
+hot block charged on the ground: graphite 3000 to 1500 K ~2.0 kJ/kgK gives MJ/kg 3.0 ; hydrogen to 2500 K takes ~37 MJ/kg; graphite per kg hydrogen 12.333333333333334 ; best speed with no payload m/s 613.2276557303547
+beam from the ground: jet power for 25.8 kN at 800 s, MW 101.204628
+radiating skirt: 5 m2 at 1500 K, eps .85, MW 1.2199359374999998 against wall heat of a hydrogen expander, several MW
+screaming chamber as its own pump: cycles in 260 s at 1390 Hz 361400
+glass-lined wall: skin mm at 30 MW/m2, k 2.5, 2300-800 K: 0.125 ; flux ratio with 2300 K surface (3500 K gas): 0.4444444444444444 ; at the lower flux skin mm 0.28153153153153154
+spinning ring with hydrogen: rim speed for 75 bar 459.6385597769217 titanium ring stress MPa 935.9154929577466
+bore-length bell: outer wall 1.4 m2 x 10 mm x 1450 kg/m3 kg 20.299999999999997 ; stage shell saved 0.9 m x pi x 1.25 m x 5.5 kg/m2 19.438604544086846
+nozzleless ullage motor: propellant +25 % on 32 kg 8 nozzle saved kg, about 5 [G]
+frozen alumina on a kick-motor throat: 12 MW/m2 for 85 s, GJ/m2 1.02
+silicon heat store: hydrogen for 1.5 km/s on 2000 kg at 800 s 348.0599408606109 kg; silicon at 1.79 MJ/kg one shot kg 7388.981984750399
+battery only for the first 30 s, kg 4.282407407407407
+molten tin lining 1 mm at 20 MW/m2, k 33: drop K 606.060606060606 flux ratio 0.7777777777777778
+afterburned turbine exhaust: 3 % of flow raised from 250 to 330 s on a 340 s engine: gain s 2.4
+ejector shroud: 10 % thrust for the first 50 of 150 s, speed gain m/s ~ 68.64654999999999 before its own weight and drag
+plume dust: 16 kN lander over 10 m2, surface pressure Pa 1600.0

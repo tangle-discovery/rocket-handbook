@@ -1,0 +1,9 @@
+Equal tank volume 400.0 m3, 60 t on top [G]; equal mass: 500 t at lift-off
+  RS-25      rho   362 kg/m3  Isp_eff 420  Isp x density 152  dv 4451 m/s at equal volume
+  RD-180     rho  1028 kg/m3  Isp_eff 329  Isp x density 338  dv 5990 m/s at equal volume
+  Raptor     rho   833 kg/m3  Isp_eff 341  Isp x density 285  dv 5864 m/s at equal volume
+  RD-275     rho  1175 kg/m3  Isp_eff 305  Isp x density 359  dv 6059 m/s at equal volume
+  Merlin 1C  rho  1017 kg/m3  Isp_eff 300  Isp x density 305  dv 5588 m/s at equal volume
+exit area from thrust difference: RS-25 4.14 m2 -> 2.29 m; F-1 9.87 m2 -> 3.54 m; HM7B 0.209 m2 -> 0.52 m
+MR-80B at 168 kg: T/W 2.19; eight of them 1344 kg
+LM descent engine: T/W 26.8

@@ -1,0 +1,71 @@
+reference dv 5160 m/s (343 s, 250 kg burnout [G], 300 kg payload)
+burn 261 s; battery energy 6.3 kWh; at 180 Wh/kg 35 kg, a third carried to the end 12
+Rutherford-class, electric: Isp 343, engine and its power 58 kg, tank 14 kg, payload 300 kg
+A self-pumping 18 bar: Isp 357, engine and its power 48 kg, tank 24 kg, payload 345 kg
+A self-pumping 12 bar: Isp 355, engine and its power 58 kg, tank 24 kg, payload 329 kg
+B spinning 50 bar: Isp 361, engine and its power 42 kg, tank 14 kg, payload 373 kg
+pressure-fed 12 bar: Isp 350, engine and its power 138 kg, tank 104 kg, payload 152 kg
+RL10-class LH2 expander (tank penalty): Isp 450, engine and its power 170 kg, tank 14 kg, payload 399 kg
+payload per second of Isp 3.14 kg; per kg of burnout mass 1.0
+--- A: self-pumping, 25.8 kN vacuum
+Pc 12 bar Isp 358 s mdot 7.36 (fuel 1.94 ox 5.42) Dt 116 mm De(150) 1.42 m
+   Lc 0.25 to eps 10: heat 1.80 MW, peak 11.4 MW/m2, area 0.48 m2
+   Lc 0.25 to eps 30: heat 2.21 MW, peak 11.4 MW/m2, area 1.10 m2
+   Lc 0.4 to eps 10: heat 2.22 MW, peak 11.4 MW/m2, area 0.57 m2
+   Lc 0.4 to eps 30: heat 2.62 MW, peak 11.4 MW/m2, area 1.20 m2
+   loop C3H8 hokkaido: need 17 bar -> q 156 kJ/kg, Tj 380 K, m 5, p3 19 bar, T3 173 K, heat 0.30 MW
+   loop C3H8 good: need 17 bar -> q 114 kJ/kg, Tj 420 K, m 8, p3 19 bar, T3 152 K, heat 0.22 MW
+   loop O2 hokkaido: need 17 bar -> q 63 kJ/kg, Tj 135 K, m 3.5, p3 20 bar, T3 101 K, heat 0.34 MW
+   loop O2 good: need 17 bar -> q 44 kJ/kg, Tj 200 K, m 7, p3 19 bar, T3 90 K, heat 0.24 MW
+Pc 18 bar Isp 359 s mdot 7.32 (fuel 1.88 ox 5.44) Dt 95 mm De(150) 1.16 m
+   Lc 0.25 to eps 10: heat 1.92 MW, peak 16.9 MW/m2, area 0.34 m2
+   Lc 0.25 to eps 30: heat 2.33 MW, peak 16.9 MW/m2, area 0.75 m2
+   Lc 0.4 to eps 10: heat 2.43 MW, peak 16.9 MW/m2, area 0.42 m2
+   Lc 0.4 to eps 30: heat 2.83 MW, peak 16.9 MW/m2, area 0.83 m2
+   loop C3H8 hokkaido: need 26 bar -> q 203 kJ/kg, Tj 420 K, m 4, p3 28 bar, T3 195 K, heat 0.38 MW
+   loop C3H8 good: need 26 bar -> q 145 kJ/kg, Tj 420 K, m 6, p3 28 bar, T3 167 K, heat 0.27 MW
+   loop O2 hokkaido: need 26 bar -> None
+   loop O2 good: need 26 bar -> q 56 kJ/kg, Tj 165 K, m 4.5, p3 28 bar, T3 97 K, heat 0.31 MW
+--- B: spinning ring, 25.8 kN vacuum, LOX/propane, Pc 70 bar
+N 3: Isp 363 mdot 7.24 Dt 27.8 mm De(150) 340 mm heat 2.59 MW peak 66 MW/m2; if oxygen takes it all dh 478 kJ/kg; if fuel 1433 kJ/kg
+N 6: Isp 363 mdot 7.24 Dt 19.6 mm De(150) 240 mm heat 3.38 MW peak 71 MW/m2; if oxygen takes it all dh 622 kJ/kg; if fuel 1865 kJ/kg
+N 8: Isp 363 mdot 7.24 Dt 17.0 mm De(150) 208 mm heat 3.80 MW peak 73 MW/m2; if oxygen takes it all dh 699 kJ/kg; if fuel 2098 kJ/kg
+N 12: Isp 363 mdot 7.24 Dt 13.9 mm De(150) 170 mm heat 4.52 MW peak 76 MW/m2; if oxygen takes it all dh 832 kJ/kg; if fuel 2497 kJ/kg
+rim speed for 105 bar with propane 92 K: 170 m/s; self hoop stress of a thin ring: Inconel 718 237 MPa, Ti-6Al-4V 128 MPa
+rim speed for 105 bar with oxygen 66 K: 129 m/s; self hoop stress of a thin ring: Inconel 718 137 MPa, Ti-6Al-4V 74 MPa
+rim speed for 105 bar with methane 111 K: 222 m/s; self hoop stress of a thin ring: Inconel 718 405 MPa, Ti-6Al-4V 219 MPa
+rim speed for 105 bar with RP-1: 161 m/s; self hoop stress of a thin ring: Inconel 718 212 MPa, Ti-6Al-4V 115 MPa
+u 170.0 r 0.35: 4638 rpm, 8420 g; cant 2.74 deg; pump power 209 kW; oxygen rim pressure 181 bar; 2.5 kg chamber pulls 206 kN; droplet 30 um drift 52 m/s
+spin energy 318 kJ, angular momentum 1309 N m s, gimbal torque at 5 deg/s 114 N m
+self start from 5 bar tank, 3.6 deg cant, no starter: 19 s to 98 % speed
+
+=== A state points, Pc 15 bar, mixture 2.9, losses mid
+Isp 359 mdot 7.34 fuel 1.88 ox 5.45 Dt 103.9 mm; De for 150: 1.27 m; for 100: 1.04 m
+fuel m 3.5: motive 22 bar 380 K 0.537 kg/s rho 38; vapour jet 450 m/s; mixed 115 m/s quality 0.000; out 33.6 bar 202 K subcooled 154 K; heat 0.38 MW; vapour throat 11.2 mm; mixing throat 6.6 mm
+fuel m 4.0: motive 22 bar 380 K 0.470 kg/s rho 38; vapour jet 450 m/s; mixed 106 m/s quality 0.000; out 29.2 bar 193 K subcooled 156 K; heat 0.34 MW; vapour throat 10.5 mm; mixing throat 6.7 mm
+fuel m 5.0: motive 22 bar 380 K 0.376 kg/s rho 38; vapour jet 450 m/s; mixed 92 m/s quality 0.000; out 23.3 bar 179 K subcooled 159 K; heat 0.28 MW; vapour throat 9.4 mm; mixing throat 7.0 mm
+fuel m 6.0: motive 22 bar 380 K 0.314 kg/s rho 38; vapour jet 450 m/s; mixed 83 m/s quality 0.000; out 19.5 bar 169 K subcooled 160 K; heat 0.24 MW; vapour throat 8.6 mm; mixing throat 7.3 mm
+oxygen m 3.5: motive 18 bar 170 K 1.559 kg/s rho 45; vapour jet 301 m/s; mixed 77 m/s quality 0.036; out 14.1 bar 105 K subcooled 20 K; heat 0.39 MW; vapour throat 18.2 mm; mixing throat 22.7 mm
+oxygen m 4.0: motive 18 bar 170 K 1.364 kg/s rho 45; vapour jet 301 m/s; mixed 71 m/s quality 0.004; out 24.7 bar 101 K subcooled 36 K; heat 0.35 MW; vapour throat 17.0 mm; mixing throat 12.5 mm
+oxygen m 5.0: motive 18 bar 170 K 1.091 kg/s rho 45; vapour jet 301 m/s; mixed 62 m/s quality 0.000; out 19.3 bar 95 K subcooled 37 K; heat 0.29 MW; vapour throat 15.2 mm; mixing throat 11.0 mm
+oxygen m 6.0: motive 18 bar 170 K 0.909 kg/s rho 45; vapour jet 301 m/s; mixed 56 m/s quality 0.000; out 16.3 bar 91 K subcooled 38 K; heat 0.25 MW; vapour throat 13.9 mm; mixing throat 11.3 mm
+viscosity of propane, mPa s: {90: 7.66, 95: 5.38, 100: 3.92, 105: 2.95, 110: 2.29, 120: 1.53, 140: 0.84}
+
+=== B, Pc 50 bar
+Isp 362 mdot 7.26 fuel 1.81 ox 5.44; 4615 rpm; 7147 g; fuel rim p 81 bar, ox rim p 137 bar; power 153 kW; cant 2.33 deg
+N 3: Dt 32.8 mm, De(150) 402 mm, pitch on the ring 628 mm, heat 2.43 MW, peak 48 MW/m2, oxygen rise 447 kJ/kg
+N 6: Dt 23.2 mm, De(150) 284 mm, pitch on the ring 314 mm, heat 3.12 MW, peak 52 MW/m2, oxygen rise 574 kJ/kg
+N 8: Dt 20.1 mm, De(150) 246 mm, pitch on the ring 236 mm, heat 3.49 MW, peak 53 MW/m2, oxygen rise 642 kJ/kg
+droplet 10 um terminal speed at 7147 g: 4 m/s; evaporation time d2/K with K 3e-7..1e-6 m2/s: 0.10-0.33 ms; distance 0-1 mm
+droplet 20 um terminal speed at 7147 g: 11 m/s; evaporation time d2/K with K 3e-7..1e-6 m2/s: 0.40-1.33 ms; distance 4-15 mm
+droplet 40 um terminal speed at 7147 g: 25 m/s; evaporation time d2/K with K 3e-7..1e-6 m2/s: 1.60-5.33 ms; distance 40-132 mm
+thermosiphon head: oxygen 1255 to 300 kg/m3 between r .26 and .30: 25 bar
+
+=== fair payload: everyone gets oxygen and propane and a 1.15 m bell
+electric pump, kerosene, as flown: Isp 343, engine and power 58 kg -> payload 300 kg
+electric pump, propane, 50 bar, bigger bell: Isp 361, engine and power 67 kg -> payload 348 kg
+A 15 bar: Isp 356, engine and power 52 kg -> payload 338 kg
+A 11 bar: Isp 353, engine and power 60 kg -> payload 320 kg
+B 50 bar: Isp 362, engine and power 44 kg -> payload 375 kg
+B 50 bar, 25 kg heavier: Isp 362, engine and power 69 kg -> payload 350 kg
+pressure-fed propane 12 bar: Isp 351, engine and power 138 kg -> payload 156 kg

@@ -1,0 +1,9 @@
+reference dv 5160 m/s (343 s, 250 kg burnout [G], 300 kg payload)
+burn 261 s; battery energy 6.3 kWh; at 180 Wh/kg 35 kg, a third carried to the end 12
+Rutherford-class, electric: Isp 343, engine and its power 58 kg, tank 14 kg, payload 300 kg
+A self-pumping 18 bar: Isp 357, engine and its power 48 kg, tank 24 kg, payload 345 kg
+A self-pumping 12 bar: Isp 355, engine and its power 58 kg, tank 24 kg, payload 329 kg
+B spinning 50 bar: Isp 361, engine and its power 42 kg, tank 14 kg, payload 373 kg
+pressure-fed 12 bar: Isp 350, engine and its power 138 kg, tank 104 kg, payload 152 kg
+RL10-class LH2 expander (tank penalty): Isp 450, engine and its power 170 kg, tank 14 kg, payload 399 kg
+payload per second of Isp 3.14 kg; per kg of burnout mass 1.0

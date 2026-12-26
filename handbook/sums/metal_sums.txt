@@ -1,0 +1,102 @@
+
+[sum 1] specific speed units
+Omega_s = Ns_US * 0.0003658961513057919  i.e. 1 dimensionless = 2733.0159020018386 US
+800 US -> 0.293
+1000 US -> 0.366
+2000 US -> 0.732
+3000 US -> 1.098
+10000 US -> 3.659
+40000 US -> 14.636
+70000 US -> 25.613
+
+[sum 2] thermodynamic B-factor, head drop per unit vapour/liquid volume ratio
+ph2 20.0 K pv 0.093414 MPa rho_l 71.135 rho_v 1.244 dT at B=1 0.817 K; dh_v/dT 45.22 m/K; head at B=1 37.0 m
+ph2 22.0 K pv 0.1635 MPa rho_l 68.743 rho_v 2.0708 dT at B=1 1.209 K; dh_v/dT 68.72 m/K; head at B=1 83.1 m
+ph2 24.0 K pv 0.26478 MPa rho_l 66.01 rho_v 3.2546 dT at B=1 1.644 K; dh_v/dT 99.47 m/K; head at B=1 163.5 m
+o2 90.0 K pv 0.09935 MPa rho_l 1142.1 rho_v 4.3871 dT at B=1 0.482 K; dh_v/dT 1.14 m/K; head at B=1 0.5 m
+o2 95.0 K pv 0.16308 MPa rho_l 1116.9 rho_v 6.9203 dT at B=1 0.752 K; dh_v/dT 1.66 m/K; head at B=1 1.2 m
+ch4 110.0 K pv 0.08813 MPa rho_l 424.78 rho_v 1.5982 dT at B=1 0.557 K; dh_v/dT 2.48 m/K; head at B=1 1.4 m
+ch4 120.0 K pv 0.19143 MPa rho_l 409.9 rho_v 3.2619 dT at B=1 1.109 K; dh_v/dT 4.38 m/K; head at B=1 4.9 m
+
+[sum 3] Brumfield optimum: S'ss max=5055/((1+K)^.25 K^.5), phi=sqrt(K/(2(1+K)))
+K* 0.006 phi 0.055 S'ss 65162 dimensionless 23.8
+K* 0.01 phi 0.07 S'ss 50424 dimensionless 18.5
+K* 0.02 phi 0.099 S'ss 35568 dimensionless 13.0
+K* 0.03 phi 0.121 S'ss 28970 dimensionless 10.6
+K* 0.05 phi 0.154 S'ss 22333 dimensionless 8.2
+
+[sum 4] one worked pump pair: 100 kg/s methane 0.5->45 MPa, 330 kg/s oxygen 0.5->38 MPa
+CH4 Q 0.236 m3/s H 10702 m Omega_s 0.262 Ns_US 715 u2 458 m/s D2 292 mm; inducer D1 133 mm tip 208 m/s cm 18.8 power at eta .75 14.0 MW
+   Sss_US 20000 needs NPSH 126.1 m = 5.24 bar
+   Sss_US 30000 needs NPSH 73.4 m = 3.05 bar
+   Sss_US 40000 needs NPSH 50.0 m = 2.08 bar
+CH4 per stage of 2 Q 0.236 m3/s H 5351 m Omega_s 0.44 Ns_US 1203 u2 324 m/s D2 206 mm; inducer D1 133 mm tip 208 m/s cm 18.8 power at eta .75 7.0 MW
+   Sss_US 20000 needs NPSH 126.1 m = 5.24 bar
+   Sss_US 30000 needs NPSH 73.4 m = 3.05 bar
+   Sss_US 40000 needs NPSH 50.0 m = 2.08 bar
+LOX Q 0.289 m3/s H 3351 m Omega_s 0.508 Ns_US 1387 u2 256 m/s D2 223 mm; inducer D1 157 mm tip 181 m/s cm 16.3 power at eta .75 14.5 MW
+   Sss_US 20000 needs NPSH 95.5 m = 10.69 bar
+   Sss_US 30000 needs NPSH 55.6 m = 6.22 bar
+   Sss_US 40000 needs NPSH 37.9 m = 4.24 bar
+
+[sum 5] disk friction P = 0.5 Cm rho w^3 r^5, Daily-Nece regime IV Cm=0.102 (s/r)^0.1 Re^-0.2, both faces, s/r=0.05 (textbook coefficient, page not opened)
+LOX Re 1.73e+08 Cm 0.0017 P both faces 0.209 MW
+CH4 Re 2.37e+08 Cm 0.0016 P both faces 0.697 MW
+LH2 Re 4.44e+08 Cm 0.00141 P both faces 0.184 MW
+
+[sum 6] Jeffcott rotor: k, k_xy, c -> log decrement; stable if c*w_n > k_xy
+zeta 0.02 kxy 0.0e+00 N/m whirl 15096 rpm logdec 0.126
+zeta 0.02 kxy 2.0e+06 N/m whirl 15096 rpm logdec 0.084
+zeta 0.02 kxy 6.0e+06 N/m whirl 15099 rpm logdec -0.0
+zeta 0.02 kxy 8.0e+06 N/m whirl 15101 rpm logdec -0.042
+zeta 0.06 kxy 8.0e+06 N/m whirl 15077 rpm logdec 0.209
+whirl-frequency-ratio limit: speed at onset = w_n/WFR; WFR .5 -> 2.0 w_n; .25 -> 4 w_n
+
+[sum 7] Lomakin, derived: K=(pi/4) dp D L/c * A sig/(A+sig)^2, A=1+xi, sig=lambda L/(2c); peak 0.196 dp D L/c at sig=A (constant friction, no swirl, no circumferential flow)
+dp 30.0 MPa D 0.08 L 0.02 c 0.0001 sigma 1.5 K 9.20e+07 N/m
+dp 30.0 MPa D 0.08 L 0.02 c 0.0002 sigma 0.75 K 4.54e+07 N/m
+dp 44.9 MPa D 0.0848 L 0.0224 c 0.000102 sigma 2.2 K 1.46e+08 N/m
+
+[sum 8] cooled wall: dT=qt/k, thermal stress EadT/2(1-nu), ligament bending p w^2/2t^2, Pc hoop not carried
+GRCop-class q 60.0 t 0.7 mm dT 140 K elastic stress 181 MPa
+GRCop-class q 120.0 t 0.7 mm dT 280 K elastic stress 363 MPa
+NARloy-Z q 120.0 t 0.7 mm dT 285 K elastic stress 408 MPa
+nickel alloy hot q 20.0 t 0.5 mm dT 500 K elastic stress 1030 MPa
+w 1.0 t 0.7 dp 20 MPa bending 20.4 MPa shear 14.3
+w 1.5 t 0.7 dp 20 MPa bending 45.9 MPa shear 21.4
+w 2.0 t 0.7 dp 20 MPa bending 81.6 MPa shear 28.6
+hot face strain against cold jacket: d(alpha T) with 800 K wall, 150 K jacket = 1.17 %
+
+[sum 9] SP-8007 Rev 2 knockdown
+r/t 50 axial 0.678 bending 0.739 sigma_cr/E axial 8.21e-03
+r/t 100 axial 0.581 bending 0.66 sigma_cr/E axial 3.52e-03
+r/t 200 axial 0.471 bending 0.571 sigma_cr/E axial 1.43e-03
+r/t 400 axial 0.357 bending 0.478 sigma_cr/E axial 5.40e-04
+r/t 800 axial 0.253 bending 0.394 sigma_cr/E axial 1.91e-04
+r/t 1500 axial 0.179 bending 0.334 sigma_cr/E axial 7.22e-05
+
+[sum 10] netting: helical+hoop. t_hel=pR/(2 s_f cos^2 a); t_hoop=pR/(2 s_f)(2-tan^2 a)
+12 deg helical share t_h*sf/(pR) 0.523 hoop 0.977
+20 deg helical share t_h*sf/(pR) 0.566 hoop 0.934
+30 deg helical share t_h*sf/(pR) 0.667 hoop 0.833
+45 deg helical share t_h*sf/(pR) 1.0 hoop 0.5
+54.7356 deg helical share t_h*sf/(pR) 1.5 hoop 0.0
+polar opening ratio 0.2 geodesic cylinder angle 11.5 deg
+polar opening ratio 0.3 geodesic cylinder angle 17.5 deg
+polar opening ratio 0.5 geodesic cylinder angle 30.0 deg
+
+[sum 11] cryogenic contraction from 293 K, NIST fits, 1e-5
+T 90 Ti-6Al-4V -156.6 OFHC Cu -292.9 ; gap change on 100 mm radius 136.0 um
+T 111 Ti-6Al-4V -145.4 OFHC Cu -270.8 ; gap change on 100 mm radius 125.0 um
+T 20.4 Ti-6Al-4V -173.6 OFHC Cu -325.4 ; gap change on 100 mm radius 152.0 um
+
+[sum 12] wear-ring gap stack: nominal 0.100 mm radial, seven contributors
+worst case 0.017 RSS 3s 0.067 MC mean 0.0872 0.135 pct 0.0487 max reduction seen 0.064
+
+[sum 13] flange gapping: total axial load, bolts, preload scatter
+end load per bolt 39.3 kN; separation factor 1.2 ; scatter +- 0.35 -> nominal preload 76.3 kN; max preload 103.0
+end load per bolt 39.3 kN; separation factor 1.2 ; scatter +- 0.25 -> nominal preload 66.1 kN; max preload 82.7
+end load per bolt 39.3 kN; separation factor 1.2 ; scatter +- 0.1 -> nominal preload 55.1 kN; max preload 60.6
+end load per bolt 39.3 kN; separation factor 1.4 ; scatter +- 0.35 -> nominal preload 89.0 kN; max preload 120.2
+end load per bolt 39.3 kN; separation factor 1.4 ; scatter +- 0.25 -> nominal preload 77.2 kN; max preload 96.5
+end load per bolt 39.3 kN; separation factor 1.4 ; scatter +- 0.1 -> nominal preload 64.3 kN; max preload 70.7

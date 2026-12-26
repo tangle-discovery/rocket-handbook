@@ -1,0 +1,19 @@
+fuel 4.5 p3 25.9 T3 186 x 0.000 v 98 q 163
+ox 3.6 p3 15.5 T3 105 x 0.029 v 76 q 69
+ox 3.7 p3 17.1 T3 104 x 0.023 v 74 q 68
+ox 3.8 p3 19.3 T3 103 x 0.016 v 73 q 66
+ox 3.9 p3 22.0 T3 102 x 0.010 v 72 q 65
+ox 4.2 p3 22.9 T3 100 x 0.000 v 69 q 61
+ox 4.5 p3 21.4 T3 98 x 0.000 v 66 q 58
+ox 4.7 p3 20.5 T3 97 x 0.000 v 64 q 56
+15 100 2.9 Tc 3406 c* 1782 ideal Isp 374.3 exit T 1520 pe 0.0123 M 22.2 {'CO': 0.255, 'CO2': 0.132, 'H2': 0.089, 'H2O': 0.376, 'OH': 0.068, 'H': 0.037, 'O': 0.016, 'O2': 0.027}
+15 150 2.9 Tc 3406 c* 1782 ideal Isp 380.0 exit T 1393 pe 0.0074 M 22.2 {'CO': 0.255, 'CO2': 0.132, 'H2': 0.089, 'H2O': 0.376, 'OH': 0.068, 'H': 0.037, 'O': 0.016, 'O2': 0.027}
+50 100 3.0 Tc 3582 c* 1799 ideal Isp 377.0 exit T 1585 pe 0.0410 M 22.9 {'CO': 0.241, 'CO2': 0.148, 'H2': 0.076, 'H2O': 0.394, 'OH': 0.069, 'H': 0.028, 'O': 0.015, 'O2': 0.029}
+50 150 3.0 Tc 3582 c* 1799 ideal Isp 382.8 exit T 1454 pe 0.0246 M 22.9 {'CO': 0.241, 'CO2': 0.148, 'H2': 0.076, 'H2O': 0.394, 'OH': 0.069, 'H': 0.028, 'O': 0.015, 'O2': 0.029}
+spin-up from 3 bar tank, cant 2.6 deg: 30 s, reached 0.98
+spin-up from 5 bar tank, cant 2.6 deg: 24 s, reached 0.98
+inward droplet jet 40 m/s climbs 11 mm, returns after 1.14 ms (no drag)
+inward droplet jet 60 m/s climbs 26 mm, returns after 1.71 ms (no drag)
+inward droplet jet 80 m/s climbs 46 mm, returns after 2.28 ms (no drag)
+ring load IN718 at 145 m/s MPa 172.19475 chamber 2.4 kg pull kN 168.20000000000002 angular momentum 1044.0000000000002 energy kJ 252.3000000000001
+warm metal: 8 kg copper 290->120 K gives MJ 0.4624 propane vapour kg 0.7113846153846154

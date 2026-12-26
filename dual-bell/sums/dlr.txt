@@ -1,0 +1,6 @@
+DLR 2007: design Mach 5.85, thmax 20.4, wall M at inflection 3.709, wall angle 16.14, pw/p0 0.00978
+  Mach on C- from inflection: wall 3.71 ... axis 5.83
+ alpha  5.0: Me 4.071 pe/p0 0.00599 full length 9.26 Rt, full eps 23.6, exit angle -0.2 | at 8.3 Rt: eps 23.5 th 1.3 | 1/M criterion NPR 41.0, base-end NPR 27.6
+ alpha  7.2: Me 4.248 pe/p0 0.00476 full length 11.13 Rt, full eps 28.3, exit angle -0.1 | at 8.3 Rt: eps 27.3 th 4.1 | 1/M criterion NPR 49.5, base-end NPR 27.6
+ alpha  9.0: Me 4.401 pe/p0 0.00391 full length 13.00 Rt, full eps 33.5, exit angle -0.1 | at 8.3 Rt: eps 30.7 th 6.3 | 1/M criterion NPR 58.1, base-end NPR 27.6
+DB3-like base length 5.2, eps 9.0 assumed: MD 5.88 M 3.536

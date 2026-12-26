@@ -1,0 +1,61 @@
+--- A
+thrust where wall heat (1.9 MW) just meets loop need (0.65 MW)        220.4 kN
+helium to fill 2 m3 at 5 bar if it sits at 200 K                      2.407 kg
+helium to fill 2 m3 at 5 bar if it sits at 62 K                       7.765 kg
+interface to condense propane vapour, 0.5 MW/m2K x 80 K, 660 kJ/kg     0.006893 m2
+smooth liquid jet 9 mm x 120 mm                                    0.003393 m2
+pressure kept if density before shock is 0.5 of liquid, diffuser 1         0.75 
+pressure kept if density before shock is 0.2 of liquid, diffuser 1         0.36 
+pressure kept if density before shock is 0.5 of liquid, diffuser 0.86       0.8314 
+pressure kept if density before shock is 0.2 of liquid, diffuser 0.86       0.4121 
+liner strain, 17.6e-6/K x 600 K                                       1.056 %
+--- B
+omega                                                                 483.3 rad/s
+2 omega w at 1,200 m/s                                             1.16e+06 m/s2
+throat gas density                                                    2.333 kg/m3
+pressure across 23.2 mm throat                                       0.6279 bar
+  share of throat pressure                                             2.18 %
+Rossby number of bell, 3,700 m/s, 0.28 m                              13.67 
+  jet bend                                                            2.096 deg
+Rayleigh-Taylor time over 20 mm, 0.06 A b t^2, A 0.8                  2.438 ms
+stay time, L* 0.8 m                                                   1.107 ms
+flux against S9 at 138 bar, 66 mm                                    0.5471 
+mean hoop tension of six 168 kN pulls                                 160.4 kN
+  carbon area at 800 MPa                                              2.005 cm2
+  carbon mass at 1,600 kg/m3, radius 0.35                            0.7056 kg
+Ti-6Al-4V ring self stress                                            93.14 MPa
+IN718 ring self stress                                                172.2 MPa
+0.5 kg liner load                                                     35.04 kN
+friction 3 kW per kg of flow                                         0.4132 kJ/kg
+  jet energy per kg at 362 s                                           6301 kJ/kg
+gyroscopic moment, 1,044 N m s at 5 deg/s                             91.11 N m
+stage roll inertia                                                      108 kg m2
+  roll after braking wheel                                            92.31 rpm
+rim speed for 70 bar, propane 725 kg/m3                                 139 m/s
+rim speed for 75 bar, hydrogen 71 kg/m3                               459.6 m/s
+--- C
+web burned in 0.612 s at 1,886 psi                                    13.79 mm
+burning perimeter                                                    0.3871 m
+plain round: hole radius                                              54.72 mm
+  tube radius with 5 mm lining and wall                               73.51 mm
+  dead mass                                                             122 kg
+  against four real motors                                           0.8908 
+  impulse per installed kg                                             1257 m/s
+torus inner-side stress over straight pipe                            1.015 
+outer to inner length                                                 1.059 
+port to throat area, per side                                         4.281 
+alumina drop with omega tau = 1 at 90 Hz                              32.57 um
+thrust lost to 20 degree cant                                         6.031 %
+pressure exponent 1/(1-0.45)                                          1.818 
+moment/FR, one of four dead (F of four)                                0.25 
+moment/FR, one of 24 shut, constant flow                            0.04348 
+--- ring bending modes, free thin ring: f = n(n^2-1)/sqrt(n^2+1) sqrt(EI/(m R^4))/2 pi; steel 2 mm wall, tube radius 50 mm, 17.2 kg/m
+n = 2                                                                 12.07 Hz
+n = 3                                                                 34.15 Hz
+n = 4                                                                 65.47 Hz
+n = 5                                                                 105.9 Hz
+--- Jakob numbers from saved NIST saturation tables, sink enthalpy over latent heat
+oxygen 62 K, 2 bar                                                    0.289 
+oxygen 62 K, 2.5 bar                                                 0.3151 
+propane 105 K, 2 bar                                                 0.7305 
+water 10 C, 1.5 bar (4.19 kJ/kgK, 111.3 C, 2,226 kJ/kg)              0.1907 

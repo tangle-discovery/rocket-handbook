@@ -1,0 +1,8 @@
+oxygen 58 K tank 5 bar: closed chamber pressure p5 8.5 p50 17.5 p95 22.9 bar; does not close in 0 of 30
+oxygen 58 K tank 8 bar: closed chamber pressure p5 13.5 p50 20.3 p95 32.4 bar; does not close in 0 of 30
+oxygen 62 K tank 5 bar: closed chamber pressure p5 7.4 p50 14.4 p95 21.3 bar; does not close in 0 of 30
+oxygen 62 K tank 8 bar: closed chamber pressure p5 9.4 p50 17.0 p95 27.7 bar; does not close in 0 of 30
+oxygen 66 K tank 5 bar: closed chamber pressure p5 6.4 p50 10.4 p95 15.7 bar; does not close in 0 of 30
+oxygen 66 K tank 8 bar: closed chamber pressure p5 9.5 p50 16.8 p95 22.9 bar; does not close in 0 of 30
+propane 100 K tank 5 bar: closed chamber pressure p5 23.5 p50 32.5 p95 41.9 bar; does not close in 0 of 30
+propane 100 K tank 8 bar: closed chamber pressure p5 25.4 p50 36.1 p95 45.8 bar; does not close in 0 of 30

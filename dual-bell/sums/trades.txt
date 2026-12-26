@@ -1,0 +1,15 @@
+DB3 base = same ideal contour cut at 5.2: eps 9.37 M 3.532 ; 1/M rule at the kink 22.6, at 7.2 deg 39.3
+   DB3 L' 0.41: Le 3.61 eps 18.5
+   DB3 L' 0.49: Le 5.00 eps 21.0
+   DB3 L' 0.56: Le 6.62 eps 23.1
+   DB3 L' 0.61: Le 8.13 eps 24.2
+   base 6.2, 7.2 deg: [(0.41, 4.31, 22.0), (0.49, 5.96, 24.8), (0.53, 6.99, 26.1), (0.57, 8.22, 27.3)]
+   base 6.2, 5.0 deg: [(0.39, 3.96, 19.7), (0.48, 5.72, 22.0), (0.57, 8.22, 23.5)]
+16:1 and 40:1, gamma 1.4, one-dimensional vacuum CF 1.678 1.721
+constant pressure 11.46 deg: eps 135.8 exit angle 6.1 CF 2.0627 pe 0.001253 rule 187
+ wall pressure change -15 % over the extension: angle 10.55, exit angle 7.1, CF change +0.045 %, rule NPR 174
+ wall pressure change -5 % over the extension: angle 11.18, exit angle 6.4, CF change +0.016 %, rule NPR 183
+ wall pressure change +5 % over the extension: angle 11.74, exit angle 5.8, CF change -0.015 %, rule NPR 191
+ wall pressure change +15 % over the extension: angle 12.27, exit angle 5.2, CF change -0.047 %, rule NPR 199
+ wall pressure change +30 % over the extension: angle 13.01, exit angle 4.5, CF change -0.094 %, rule NPR 211
+single ideal bell through the same exit (31 Rt, 139:1): MD 4.92 CF 2.0796 ; kink loss 0.81 %

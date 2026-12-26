@@ -1,0 +1,37 @@
+POWER BOUND  T/W max = 2 eta/(alpha g0^2 Isp)
+ Isp 1500 [(20, 0.0007), (5, 0.0028), (1, 0.0139)] alpha kg/kW needed for T/W=1: 0.01386
+ Isp 2000 [(20, 0.0005), (5, 0.0021), (1, 0.0104)] alpha kg/kW needed for T/W=1: 0.0104
+ Isp 3000 [(20, 0.0003), (5, 0.0014), (1, 0.0069)] alpha kg/kW needed for T/W=1: 0.00693
+ Isp 4200 [(20, 0.0002), (5, 0.001), (1, 0.005)] alpha kg/kW needed for T/W=1: 0.00495
+H2+O2 LHV 13.42 MJ/kg  c_max 5181 m/s  Isp 528 s
+XE-Prime EP-5C: mdot 32.0 kg/s Tc 2278 K, 1137 MW/mdot = 35.6 MJ/kg -> c <= 8433 m/s, Isp <= 860 s; power/18144 kg = 63 kW/kg
+SPT-140 jet efficiency 0.538
+NEXT mean Isp over the wear test 3945 s; mean thrust 193.2 mN
+fill time constant L*/(Gamma^2 c*) = 1.37 ms for c*=1730 L*=1.00
+fill time constant L*/(Gamma^2 c*) = 0.78 ms for c*=2300 L*=0.75
+fill time constant L*/(Gamma^2 c*) = 0.91 ms for c*=1300 L*=0.50
+100 t vehicle: thrust 1.18 MN, smallest full pulse 1617 N s  against 0.01 N s: impulse ratio 1.6e+05, propellant ratio (square) 2.6e+10
+ limit cycle 10 y 3 axes hydrazine 1 N, 10 ms full    10.4 kg
+ limit cycle 10 y 3 axes same, 4 ms pulse (0.45x)     2.1 kg
+ limit cycle 10 y 3 axes 445 N O2/CH4, 17.8 N s       2.35e+07 kg
+ limit cycle 10 y 3 axes cold gas 1 mN x 10 ms        2.96e-05 kg
+ fixed bell pc 100 bar, exit 0.40 p_a: eps<=24, vacuum C_F 1.838, loss against eps 280 8.7 %
+ fixed bell pc 100 bar, exit 0.25 p_a: eps<=34, vacuum C_F 1.871, loss against eps 280 7.0 %
+ fixed bell pc 200 bar, exit 0.40 p_a: eps<=41, vacuum C_F 1.886, loss against eps 280 6.3 %
+ fixed bell pc 200 bar, exit 0.25 p_a: eps<=59, vacuum C_F 1.916, loss against eps 280 4.8 %
+ fixed bell pc 300 bar, exit 0.40 p_a: eps<=56, vacuum C_F 1.912, loss against eps 280 5.0 %
+ fixed bell pc 300 bar, exit 0.25 p_a: eps<=82, vacuum C_F 1.939, loss against eps 280 3.6 %
+ fixed bell pc 350 bar, exit 0.40 p_a: eps<=64, vacuum C_F 1.921, loss against eps 280 4.5 %
+ fixed bell pc 350 bar, exit 0.25 p_a: eps<=93, vacuum C_F 1.947, loss against eps 280 3.2 %
+Shuttle main engine, 1 shutdown in 405 engine flights: point 0.9975 95 % interval 0.9863 to 0.9999
+ zero failures in 1 : 95 % interval lower end 0.025  one-sided 95 % 0.050
+ zero failures in 5 : 95 % interval lower end 0.478  one-sided 95 % 0.549
+ zero failures in 22 : 95 % interval lower end 0.846  one-sided 95 % 0.873
+ zero failures in 59 : 95 % interval lower end 0.939  one-sided 95 % 0.950
+ zero failures in 299 : 95 % interval lower end 0.988  one-sided 95 % 0.990
+cruise 10 km/s SPT-140 delivered fraction 0.491, input power 1746.8 W
+cruise 10 km/s NEXT delivered fraction 0.700, input power 3405.3 W
+cruise 10 km/s NEXT, 40 kg/kW delivered fraction 0.654, input power 3405.3 W
+cruise 10 km/s RL10B-2 delivered fraction 0.005 after 12 % tankage
+cruise 10 km/s H2/O2 ceiling delivered fraction 0.042 after 12 % tankage
+P(non-dominated), Isp +-0.5 %, T/W +-10 %: {'RS-25': 1.0, 'Raptor': 1.0, 'Merlin 1D': 0.31, 'NK-33': 0.02, 'RD-180': 0.0, 'RD-270': 0.75, 'Vulcain': 0.98, 'RD-191': 0.0}

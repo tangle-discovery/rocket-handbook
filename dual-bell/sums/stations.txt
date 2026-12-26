@@ -1,0 +1,21 @@
+RT0 2.037e+06, T0 3651 K at 14.9 kg/kmol, a0 1524 m/s, c* 2242 m/s, chamber flow 303 kg/s of 323
+ throat                             r 0.137 m  M 1.00  p  66.5754 bar  T 3412 K  u 1473 m/s  rho 3.4970  rho*u 5152
+ mean flow at 5.0:1                 r 0.306 m  M 2.68  p   4.1932 bar  T 2430 K  u 3331 m/s  rho 0.3093  rho*u 1030
+ mean flow at 32.3:1                r 0.777 m  M 3.79  p   0.3967 bar  T 1819 K  u 4080 m/s  rho 0.0391  rho*u 159
+ mean flow at 50.0:1                r 0.967 m  M 4.04  p   0.2328 bar  T 1704 K  u 4206 m/s  rho 0.0245  rho*u 103
+ wall just before the kink          r 0.967 m  M 3.82  p   0.3746 bar  T 1806 K  u 4094 m/s  rho 0.0372  rho*u 152
+ wall after the fan and to the lip  r 0.967 m  M 4.26  p   0.1446 bar  T 1607 K  u 4310 m/s  rho 0.0161  rho*u 70
+ mean flow at the lip 135.8:1       r 1.594 m  M 4.61  p   0.0699 bar  T 1469 K  u 4452 m/s  rho 0.0085  rho*u 38
+ axis at the end of the core        r 0.000 m  M 4.59  p   0.0721 bar  T 1475 K  u 4446 m/s  rho 0.0088  rho*u 39
+  unit Reynolds at M 3.82: 2.37e+06 per m ; Re over 1.9 m 4.5e+06 ; flat-plate delta 33 mm
+  unit Reynolds at M 4.26: 1.18e+06 per m ; Re over 1.9 m 2.2e+06 ; flat-plate delta 38 mm
+ cold model unit Re: throat-based 1.03e7 published; flight sqrt(g)p0 Rt/(rho.. ) a0 rho0 Rt/mu0 = 1.13e+07
+ neck wall 12 mm equivalent: stress at bound 1124 MPa, at a quarter 281 MPa, times 1.7 dynamic 478
+ neck wall 18 mm equivalent: stress at bound 720 MPa, at a quarter 180 MPa, times 1.7 dynamic 306
+ extension root skin 2 mm: stress at bound 64 MPa
+ extension root skin 3 mm: stress at bound 43 MPa
+ lip oval mode (2 lobes), hat 30 mm of 1.5 mm sheet every 300 mm: 4 Hz, 22.0 kg/m2
+ lip oval mode (2 lobes), hat 45 mm of 1.5 mm sheet every 300 mm: 8 Hz, 24.0 kg/m2
+ lip oval mode (2 lobes), hat 60 mm of 1.5 mm sheet every 300 mm: 11 Hz, 26.0 kg/m2
+ skin for 1.4 x 53 kPa at 300 mm ring pitch: 2.52 mm
+ skin for 1.4 x 25 kPa at 300 mm ring pitch: 1.87 mm

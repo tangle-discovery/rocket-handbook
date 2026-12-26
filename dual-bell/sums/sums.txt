@@ -1,0 +1,99 @@
+
+== 1 THROAT of the reference engine, two routes
+ area route: At 0.0588 m2, Rt 0.1368 m ; total flow 323.0 kg/s ; pc At/mdot = 2101 m/s ; CF = F/(pc At) 2.002
+ flow route: c* 2230 m/s, chamber share 0.97: At 0.0605, Rt 0.1388, Ae/At 56.5
+ flow route: c* 2290 m/s, chamber share 0.97: At 0.0621, Rt 0.1406, Ae/At 55.1
+
+== 2 MODES, CROSSOVER, JUMP (inviscid CF, extension pressure k*pa in low mode)
+ DLR ext 1      k=1.00 crossover NPR 1176 = 16.3 km ; ground CF 1.530, aspiration loss 0.00 % of ground thrust
+ DLR ext 1      k=0.95 crossover NPR 1117 = 16.0 km ; ground CF 1.485, aspiration loss 3.02 % of ground thrust
+ DLR ext 1      k=0.85 crossover NPR 1000 = 15.3 km ; ground CF 1.395, aspiration loss 9.64 % of ground thrust
+ DLR ext 1      k=0.75 crossover NPR 882 = 14.5 km ; ground CF 1.305, aspiration loss 17.17 % of ground thrust
+    jump at NPR 267 = 6.61 km: CF 1.749 -> 1.472 = -15.9 %, -188 kN
+ DLR ext 2      k=1.00 crossover NPR 1255 = 16.7 km ; ground CF 1.460, aspiration loss 0.00 % of ground thrust
+ DLR ext 2      k=0.95 crossover NPR 1192 = 16.4 km ; ground CF 1.443, aspiration loss 1.15 % of ground thrust
+ DLR ext 2      k=0.85 crossover NPR 1067 = 15.7 km ; ground CF 1.410, aspiration loss 3.54 % of ground thrust
+ DLR ext 2      k=0.75 crossover NPR 941 = 14.9 km ; ground CF 1.377, aspiration loss 6.04 % of ground thrust
+    jump at NPR 281 = 6.99 km: CF 1.771 -> 1.673 = -5.5 %, -66 kN
+ Turin optimum  k=1.00 crossover NPR 797 = 13.8 km ; ground CF 1.517, aspiration loss 0.00 % of ground thrust
+ Turin optimum  k=0.95 crossover NPR 758 = 13.5 km ; ground CF 1.479, aspiration loss 2.54 % of ground thrust
+ Turin optimum  k=0.85 crossover NPR 678 = 12.8 km ; ground CF 1.404, aspiration loss 8.04 % of ground thrust
+ Turin optimum  k=0.75 crossover NPR 598 = 12.0 km ; ground CF 1.328, aspiration loss 14.17 % of ground thrust
+    jump at NPR 172 = 3.34 km: CF 1.640 -> 1.273 = -22.3 %, -249 kN
+    jump at NPR 200 = 4.50 km: CF 1.684 -> 1.384 = -17.8 %, -204 kN
+    jump at NPR 187 = 3.99 km: CF 1.665 -> 1.337 = -19.7 %, -222 kN
+ reference bell ground CF 1.460
+
+== 3 PAYLOAD PARTIALS, Ariane 5 ECA-like stack (Turin Table 1), ideal velocity, no gravity change
+ 1 % of core Isp = 61 m/s ; payload 0.247 m/s per kg ; so 249 kg payload per 1 % ; engine mass exchange 0.32 kg per kg (published 0.35-0.40)
+ published slope: 145 kg/1.35 % = 107 ; 240/2.19 = 110 kg per 1 %
+ DLR ext 1: each 0.01 of extension pressure k is 0.60 % of ground thrust
+ Turin optimum: each 0.01 of extension pressure k is 0.51 % of ground thrust
+
+== 4 PAYLOAD of each contour by these partials
+ DLR ext 1      vac gain 1.91 % ; exit dia 3.35 m ; ext length 1.67 m ; ext area 15.0 m2 ; extra mass 394 kg ; payload 477 - 125 = 352 kg
+ DLR ext 2      vac gain 1.51 % ; exit dia 2.72 m ; ext length 0.82 m ; ext area 6.6 m2 ; extra mass 233 kg ; payload 377 - 74 = 303 kg
+ Turin optimum  vac gain 3.40 % ; exit dia 3.19 m ; ext length 2.33 m ; ext area 19.4 m2 ; extra mass 547 kg ; payload 846 - 174 = 673 kg
+ Turin claims 1,556 kg after 500 kg of control mass: gross 1756 kg = 7.1 % of Isp at our slope, against 3.40 % of thrust in the contour
+ early jump at 3.3 km instead of 13.5 km costs 7.9 m/s = 32 kg payload
+
+== 5 FLIGHT TIME IN SNEAK TRANSITION
+ climb 150 m/s: NPR grows 1.9 % a second ; 14-22 % of NPR (planar models) lasts 7.0 to 10.6 s ; jump itself: see 6
+ climb 200 m/s: NPR grows 2.5 % a second ; 14-22 % of NPR (planar models) lasts 5.2 to 8.0 s ; jump itself: see 6
+ climb 250 m/s: NPR grows 3.1 % a second ; 14-22 % of NPR (planar models) lasts 4.2 to 6.4 s ; jump itself: see 6
+
+== 6 TIME SCALE of the jump: length over sound speed
+ cold model Rt/a0 = 2.87e-05 s
+ flight Rt/a0 = 8.60e-05 s
+ front between 0.02 and 0.2 a0 over 8.2 Rt (cold) and 17 Rt (flight): cold 1.2 to 11.8 ms, flight 7.3 to 73.1 ms
+
+== 7 SIDE LOAD bound: half of the extension full, half empty
+ cold model 27.1:1 at the criterion NPR 49.5: bound 508 N
+ flight Turin optimum at NPR 172: pa 67151 Pa, wall drop 49320 Pa, bound 294 kN, at 3.19 m from throat: 938 kN m ; at 0.1/0.25 of bound 29/73 kN
+ flight DLR ext 1 at NPR 266: pa 43340 Pa, wall drop 31429 Pa, bound 137 kN, at 2.72 m from throat: 374 kN m ; at 0.1/0.25 of bound 14/34 kN
+
+== 8 HEAT at the kink: Bartz scaling and radiating skin
+ before the kink, 50:1: h 834 W/m2K, Taw 3271 K, q to an 1,100 K wall 1.81 MW/m2
+    film effectiveness 0.00: drives 3271 K ; skin radiating both sides (0.85) settles at 1867 K
+    film effectiveness 0.50: drives 1986 K ; skin radiating both sides (0.85) settles at 1460 K
+    film effectiveness 0.70: drives 1471 K ; skin radiating both sides (0.85) settles at 1217 K
+    film effectiveness 0.85: drives 1086 K ; skin radiating both sides (0.85) settles at 979 K
+ after the kink, same radius: h 453 W/m2K, Taw 3236 K, q to an 1,100 K wall 0.97 MW/m2
+    film effectiveness 0.00: drives 3236 K ; skin radiating both sides (0.85) settles at 1652 K
+    film effectiveness 0.50: drives 1968 K ; skin radiating both sides (0.85) settles at 1321 K
+    film effectiveness 0.70: drives 1461 K ; skin radiating both sides (0.85) settles at 1123 K
+    film effectiveness 0.85: drives 1080 K ; skin radiating both sides (0.85) settles at 925 K
+
+== 9 SKIN BUCKLING, NASA SP-8007 rev 2 eq 25, sqrt(gamma)=0.75
+ Haynes 230 at 900 C, r 1.3 m, t 1.0 mm: free length for 2x a 15 kPa / 5 kPa crush: 74 / 222 mm ; mass 9.0 kg/m2
+ Haynes 230 at 900 C, r 1.3 m, t 1.5 mm: free length for 2x a 15 kPa / 5 kPa crush: 204 / 612 mm ; mass 13.5 kg/m2
+ Haynes 230 at 900 C, r 1.3 m, t 2.0 mm: free length for 2x a 15 kPa / 5 kPa crush: 419 / 1257 mm ; mass 17.9 kg/m2
+ Haynes 230 at 900 C, r 1.3 m, t 3.0 mm: free length for 2x a 15 kPa / 5 kPa crush: 1155 / 3465 mm ; mass 26.9 kg/m2
+ low-mode crush at the ground for k 0.95/0.75: 5.1 / 25.3 kPa ; high-mode crush at the jump (inside pe, outside pa at NPR 172): 53 kPa
+
+== 10 QUARTER-WAVE TONE, a/(4(L+e)), e = 0 to 0.5 L
+ cold model: 693 to 1039 Hz
+ flight, 1.67 m: 34 to 51 Hz
+ flight, 2.32 m: 24 to 37 Hz
+
+== 11 ANGLE SENSITIVITY of the 1/M rule
+ cold, 7.2 deg: NPR 49.5, 0.88 % per 0.1 deg
+ flight, 11.46 deg: NPR 187.1, 0.78 % per 0.1 deg
+  gamma 1.14, same area at wall start (1-D 44:1, M 3.97), 11.46 deg: NPR 257
+  gamma 1.18, same area at wall start (1-D 44:1, M 4.19), 11.46 deg: NPR 309
+  gamma 1.22, same area at wall start (1-D 44:1, M 4.43), 11.46 deg: NPR 375
+ frost: 1 % of wall pressure is about 1 % of NPR; a 1 deg smaller effective angle lowers the cold NPR by 8.3 %
+
+== 12 RIVAL: higher chamber pressure at the same exit diameter and exit wall pressure
+ 116 bar: area ratio 58, vac CF +0.00 % ; gas-generator share at 3 % x pc/115.5 = 3.0 % , costs 0.00 % Isp if that gas gives half
+ 150 bar: area ratio 76, vac CF +1.25 % ; gas-generator share at 3 % x pc/115.5 = 3.9 % , costs 0.45 % Isp if that gas gives half
+ 200 bar: area ratio 101, vac CF +2.54 % ; gas-generator share at 3 % x pc/115.5 = 5.2 % , costs 1.10 % Isp if that gas gives half
+ 250 bar: area ratio 126, vac CF +3.50 % ; gas-generator share at 3 % x pc/115.5 = 6.5 % , costs 1.75 % Isp if that gas gives half
+
+== 13 COMPUTE
+ axisymmetric point, 180k cells x 12k its x 4 us = 2.40 core-h
+ fine 720k x 30k x 4 us = 24.00 core-h
+ time-accurate jump 180k, 200k steps x 4 us = 40.00 core-h
+ DDES jump, 30M cells, 12 ms at 0.10 us: 3.60e+12 cell-steps ; card-hours at 1e8 cell-steps/s 10.0
+ DDES low mode, 60M, 15 ms at 0.06 us: 1.50e+13 cell-steps ; card-hours at 1e8 cell-steps/s 41.7
+ 196M reference, 17.2 ms at 46.5 ns: 7.25e+13 cell-steps ; card-hours at 1e8 cell-steps/s 201.4

@@ -1,0 +1,111 @@
+== 1. Equilibrium versus frozen, liquid reactants at boiling point
+CH4/O2 O/F 3.6 pc 20 bar: Tc 3397 K, M 21.83, gamma_s 1.123, a 1206 m/s, c* eq 1798 fr 1753 m/s
+    eps 35: Isp,vac eq 361.8 s (Te 2102 K)  frozen 331.2 s  gap 30.7 s
+    eps 100: Isp,vac eq 382.0 s (Te 1742 K)  frozen 343.3 s  gap 38.7 s
+CH4/O2 O/F 3.6 pc 80 bar: Tc 3585 K, M 22.24, gamma_s 1.130, a 1231 m/s, c* eq 1826 fr 1787 m/s
+    eps 35: Isp,vac eq 365.5 s (Te 2066 K)  frozen 339.2 s  gap 26.4 s
+    eps 100: Isp,vac eq 384.9 s (Te 1682 K)  frozen 352.1 s  gap 32.9 s
+CH4/O2 O/F 3.6 pc 300 bar: Tc 3766 K, M 22.64, gamma_s 1.135, a 1253 m/s, c* eq 1852 fr 1819 m/s
+    eps 35: Isp,vac eq 368.5 s (Te 2020 K)  frozen 346.5 s  gap 21.9 s
+    eps 100: Isp,vac eq 387.1 s (Te 1634 K)  frozen 360.1 s  gap 27.0 s
+    throat T 3574 K, wall 800 K, driving potential in MJ/kg: enthalpy, wall gas at equilibrium 8.43; enthalpy, throat composition frozen to the wall 6.43; frozen cp(T_throat) dT 6.68; frozen cp(T_ref) dT 6.24
+H2/O2 O/F 6.0 pc 20 bar: Tc 3346 K, M 13.28, gamma_s 1.132, a 1540 m/s, c* eq 2280 fr 2231 m/s
+    eps 35: Isp,vac eq 447.2 s (Te 1519 K)  frozen 420.4 s  gap 26.8 s
+    eps 100: Isp,vac eq 466.8 s (Te 1156 K)  frozen 435.1 s  gap 31.7 s
+H2/O2 O/F 6.0 pc 200 bar: Tc 3600 K, M 13.62, gamma_s 1.147, a 1588 m/s, c* eq 2323 fr 2291 m/s
+    eps 35: Isp,vac eq 450.1 s (Te 1470 K)  frozen 434.5 s  gap 15.6 s
+    eps 100: Isp,vac eq 468.8 s (Te 1115 K)  frozen 450.6 s  gap 18.2 s
+    throat T 3383 K, wall 800 K, driving potential in MJ/kg: enthalpy, wall gas at equilibrium 10.63; enthalpy, throat composition frozen to the wall 9.66; frozen cp(T_throat) dT 10.32; frozen cp(T_ref) dT 9.46
+== 2. Chapman-Jouguet, gaseous reactants at 298.15 K
+H2/O2 phi 1 p1 1.0 bar: D_CJ 2830 m/s, p2/p1 18.8, T2 3679 K
+CH4/O2 phi 1 p1 1.0 bar: D_CJ 2389 m/s, p2/p1 29.3, T2 3724 K
+CH4/O2 phi 1.1 p1 10.0 bar: D_CJ 2539 m/s, p2/p1 32.4, T2 4191 K
+== 3. Fluids: reference equation against Peng-Robinson and SRK
+check: methane 300 K 100 bar 75.175 kg/m3
+Methane 60 bar (p_r 1.3): 120K 416 PR+12% SRK-0%; 150K 369 PR+10% SRK-3%; 190K 262 PR-2% SRK-12%; 220K 80 PR+4% SRK-1%; 300K 43 PR+2% SRK-1%; 500K 23 PR+1% SRK-1%
+Methane 100 bar (p_r 2.2): 120K 420 PR+13% SRK-0%; 150K 376 PR+11% SRK-2%; 190K 295 PR+3% SRK-7%; 220K 188 PR-1% SRK-8%; 300K 75 PR+3% SRK-2%; 500K 38 PR+1% SRK-1%
+Methane 300 bar (p_r 6.5): 120K 436 PR+13% SRK+0%; 150K 401 PR+12% SRK+0%; 190K 351 PR+10% SRK-1%; 220K 311 PR+8% SRK-2%; 300K 211 PR+4% SRK-4%; 500K 108 PR+3% SRK-2%
+  Methane cp ridge: p_r 1.05: T/Tc 1.008, cp max 131.8 kJ/kg/K; p_r 1.5: T/Tc 1.076, cp max 12.5 kJ/kg/K; p_r 2: T/Tc 1.128, cp max 7.5 kJ/kg/K; p_r 3: T/Tc 1.204, cp max 5.1 kJ/kg/K; p_r 4: T/Tc 1.256, cp max 4.3 kJ/kg/K; p_r 6: T/Tc 1.316, cp max 3.7 kJ/kg/K
+Oxygen 60 bar (p_r 1.2): 90K 1155 PR+13% SRK+0%; 120K 998 PR+11% SRK-2%; 155K 657 PR-4% SRK-13%; 180K 181 PR+4% SRK-0%; 250K 100 PR+2% SRK-1%; 600K 38 PR+0% SRK-0%
+Oxygen 100 bar (p_r 2.0): 90K 1163 PR+13% SRK+0%; 120K 1015 PR+11% SRK-1%; 155K 769 PR+3% SRK-7%; 180K 423 PR+0% SRK-6%; 250K 175 PR+2% SRK-1%; 600K 62 PR+1% SRK-0%
+Oxygen 300 bar (p_r 5.9): 90K 1197 PR+13% SRK+1%; 120K 1076 PR+13% SRK+1%; 155K 923 PR+10% SRK-1%; 180K 805 PR+8% SRK-2%; 250K 509 PR+3% SRK-4%; 600K 176 PR+2% SRK-1%
+  Oxygen cp ridge: p_r 1.05: T/Tc 1.008, cp max 59.7 kJ/kg/K; p_r 1.5: T/Tc 1.072, cp max 6.2 kJ/kg/K; p_r 2: T/Tc 1.128, cp max 3.6 kJ/kg/K; p_r 3: T/Tc 1.200, cp max 2.4 kJ/kg/K; p_r 4: T/Tc 1.240, cp max 2.0 kJ/kg/K; p_r 6: T/Tc 1.256, cp max 1.7 kJ/kg/K
+ParaHydrogen 60 bar (p_r 4.7): 25K 73 PR+20% SRK+8%; 40K 55 PR+9% SRK-1%; 60K 29 PR+9% SRK+1%; 100K 14 PR+6% SRK+2%; 300K 5 PR+2% SRK+0%
+ParaHydrogen 200 bar (p_r 15.6): 25K 83 PR+19% SRK+7%; 40K 73 PR+14% SRK+3%; 60K 60 PR+10% SRK+0%; 100K 40 PR+9% SRK+1%; 300K 14 PR+4% SRK+0%
+ParaHydrogen 400 bar (p_r 31.1): 25K 91 PR+15% SRK+4%; 40K 84 PR+12% SRK+1%; 60K 75 PR+10% SRK-0%; 100K 58 PR+8% SRK-1%; 300K 26 PR+5% SRK+0%
+  ParaHydrogen cp ridge: p_r 1.05: T/Tc 1.012, cp max 376.5 kJ/kg/K; p_r 1.5: T/Tc 1.096, cp max 65.7 kJ/kg/K; p_r 2: T/Tc 1.172, cp max 39.0 kJ/kg/K; p_r 3: T/Tc 1.304, cp max 25.7 kJ/kg/K; p_r 4: T/Tc 1.412, cp max 21.2 kJ/kg/K; p_r 6: T/Tc 1.608, cp max 17.6 kJ/kg/K
+== 4. Preburners and the full-flow power balance (gas-phase equilibrium, products only)
+  fuel-rich O/F 0.15: equilibrium T 609 K, frozen cp 3027, M 17.1, CH4 left 0.89 mol (gas-phase equilibrium without soot; real CH4 cracks slowly)
+  fuel-rich O/F 0.2: equilibrium T 755 K, frozen cp 3379, M 17.4, CH4 left 0.85 mol (gas-phase equilibrium without soot; real CH4 cracks slowly)
+  fuel-rich O/F 0.25: equilibrium T 869 K, frozen cp 3570, M 17.5, CH4 left 0.81 mol (gas-phase equilibrium without soot; real CH4 cracks slowly)
+  fuel-rich O/F 0.3: equilibrium T 956 K, frozen cp 3670, M 17.5, CH4 left 0.76 mol (gas-phase equilibrium without soot; real CH4 cracks slowly)
+  ox-rich O/F 45: T 933 K, frozen cp 1144, M 31.3
+  ox-rich O/F 55: T 766 K, frozen cp 1096, M 31.4
+  ox-rich O/F 65: T 644 K, frozen cp 1054, M 31.5
+  FFSC preburner O/F 0.2 (755 K) / 60 (700 K), efficiencies base:
+     100 bar: fuel PR 1.38, preburner 154, pump 302 bar, 21 kW/(kg/s); ox PR 1.14, preburner 127, pump 150 bar, 14
+     200 bar: fuel PR 2.03, preburner 455, pump 657 bar, 47 kW/(kg/s); ox PR 1.37, preburner 307, pump 362 bar, 33
+     250 bar: fuel does not close; ox PR 1.58, preburner 444, pump 524 bar, 47
+     300 bar: fuel does not close; ox does not close
+     350 bar: fuel does not close; ox does not close
+  FFSC preburner O/F 0.2 (755 K) / 60 (700 K), efficiencies +5 points:
+     100 bar: fuel PR 1.31, preburner 147, pump 293 bar, 19 kW/(kg/s); ox PR 1.12, preburner 125, pump 148 bar, 13
+     200 bar: fuel PR 1.71, preburner 383, pump 572 bar, 38 kW/(kg/s); ox PR 1.30, preburner 291, pump 344 bar, 29
+     250 bar: fuel PR 2.39, preburner 669, pump 910 bar, 60 kW/(kg/s); ox PR 1.44, preburner 403, pump 476 bar, 40
+     300 bar: fuel does not close; ox PR 1.69, preburner 566, pump 668 bar, 57
+     350 bar: fuel does not close; ox does not close
+  FFSC preburner O/F 0.25 (869 K) / 55 (766 K), efficiencies base:
+     100 bar: fuel PR 1.29, preburner 145, pump 291 bar, 21 kW/(kg/s); ox PR 1.12, preburner 126, pump 149 bar, 13
+     200 bar: fuel PR 1.64, preburner 367, pump 553 bar, 39 kW/(kg/s); ox PR 1.32, preburner 296, pump 349 bar, 32
+     250 bar: fuel PR 2.08, preburner 584, pump 809 bar, 57 kW/(kg/s); ox PR 1.48, preburner 416, pump 491 bar, 44
+     300 bar: fuel does not close; ox PR 1.80, preburner 605, pump 714 bar, 64
+     350 bar: fuel does not close; ox does not close
+  FFSC preburner O/F 0.25 (869 K) / 55 (766 K), efficiencies +5 points:
+     100 bar: fuel PR 1.25, preburner 140, pump 285 bar, 19 kW/(kg/s); ox PR 1.11, preburner 124, pump 147 bar, 12
+     200 bar: fuel PR 1.50, preburner 335, pump 515 bar, 34 kW/(kg/s); ox PR 1.27, preburner 283, pump 334 bar, 28
+     250 bar: fuel PR 1.72, preburner 482, pump 688 bar, 46 kW/(kg/s); ox PR 1.38, preburner 386, pump 456 bar, 39
+     300 bar: fuel PR 2.25, preburner 758, pump 1014 bar, 67 kW/(kg/s); ox PR 1.56, preburner 522, pump 617 bar, 52
+     350 bar: fuel does not close; ox PR 1.91, preburner 747, pump 881 bar, 75
+  FFSC preburner O/F 0.3 (956 K) / 50 (842 K), efficiencies base:
+     100 bar: fuel PR 1.25, preburner 139, pump 285 bar, 20 kW/(kg/s); ox PR 1.11, preburner 125, pump 147 bar, 13
+     200 bar: fuel PR 1.50, preburner 335, pump 515 bar, 37 kW/(kg/s); ox PR 1.28, preburner 287, pump 338 bar, 31
+     250 bar: fuel PR 1.71, preburner 480, pump 687 bar, 49 kW/(kg/s); ox PR 1.41, preburner 395, pump 466 bar, 42
+     300 bar: fuel PR 2.23, preburner 748, pump 1002 bar, 71 kW/(kg/s); ox PR 1.61, preburner 541, pump 638 bar, 58
+     350 bar: fuel does not close; ox PR 2.17, preburner 853, pump 1006 bar, 91
+  FFSC preburner O/F 0.3 (956 K) / 50 (842 K), efficiencies +5 points:
+     100 bar: fuel PR 1.21, preburner 136, pump 280 bar, 19 kW/(kg/s); ox PR 1.10, preburner 123, pump 145 bar, 12
+     200 bar: fuel PR 1.40, preburner 312, pump 489 bar, 32 kW/(kg/s); ox PR 1.24, preburner 277, pump 326 bar, 28
+     250 bar: fuel PR 1.54, preburner 431, pump 629 bar, 42 kW/(kg/s); ox PR 1.32, preburner 371, pump 438 bar, 37
+     300 bar: fuel PR 1.76, preburner 591, pump 818 bar, 54 kW/(kg/s); ox PR 1.46, preburner 489, pump 577 bar, 49
+     350 bar: fuel PR 2.29, preburner 898, pump 1179 bar, 78 kW/(kg/s); ox PR 1.66, preburner 651, pump 768 bar, 65
+== 5. Acoustics
+  methane 300 bar chamber, R 0.13 m, L 0.35 m: 1T 2773 Hz, 2T 4599 Hz, 1R 5770 Hz, 3T 6326 Hz, 1T1R 8028 Hz, 1L closed-closed 1757 Hz
+  hydrogen 200 bar chamber, R 0.225 m, L 0.35 m: 1T 2032 Hz, 2T 3370 Hz, 1R 4228 Hz, 3T 4636 Hz, 1T1R 5883 Hz, 1L closed-closed 2229 Hz
+== 6. Separation: p_sep/p_a
+  M 2.5: Summerfield 0.40, Schmucker 0.433, Stark 0.400, Schmucker/Stark 1.08
+  M 3: Summerfield 0.40, Schmucker 0.374, Stark 0.333, Schmucker/Stark 1.12
+  M 3.5: Summerfield 0.40, Schmucker 0.333, Stark 0.286, Schmucker/Stark 1.16
+  M 4: Summerfield 0.40, Schmucker 0.301, Stark 0.250, Schmucker/Stark 1.20
+  M 4.5: Summerfield 0.40, Schmucker 0.276, Stark 0.222, Schmucker/Stark 1.24
+  M 5: Summerfield 0.40, Schmucker 0.256, Stark 0.200, Schmucker/Stark 1.28
+== 7. Solid motor
+  n 0.3: 1 % more burning area gives 1.43 % pressure; sigma_p 0.0018/K gives pi_K 0.257 %/K, 25 K is 6.6 % pressure
+  n 0.35: 1 % more burning area gives 1.54 % pressure; sigma_p 0.0018/K gives pi_K 0.277 %/K, 25 K is 7.2 % pressure
+  n 0.5: 1 % more burning area gives 2.01 % pressure; sigma_p 0.0018/K gives pi_K 0.360 %/K, 25 K is 9.4 % pressure
+  n 0.7: 1 % more burning area gives 3.37 % pressure; sigma_p 0.0018/K gives pi_K 0.600 %/K, 25 K is 16.2 % pressure
+  alumina 1 um: tau_p 1.30 us; Stokes with R_t/a* : R_t 0.05 m 0.026, R_t 0.68 m 0.0019
+  alumina 3 um: tau_p 11.67 us; Stokes with R_t/a* : R_t 0.05 m 0.233, R_t 0.68 m 0.0172
+  alumina 6 um: tau_p 46.67 us; Stokes with R_t/a* : R_t 0.05 m 0.933, R_t 0.68 m 0.0686
+  alumina 10 um: tau_p 129.63 us; Stokes with R_t/a* : R_t 0.05 m 2.593, R_t 0.68 m 0.1906
+  alumina 20 um: tau_p 518.52 us; Stokes with R_t/a* : R_t 0.05 m 10.370, R_t 0.68 m 0.7625
+  Level set, square port side 1 burning outward by w=0.25: exact perimeter 4+2 pi w
+    N 40: perimeter 5.50435 exact 5.57080 error -1.193 %
+    N 80: perimeter 5.51937 exact 5.57080 error -0.923 %
+    N 160: perimeter 5.53516 exact 5.57080 error -0.640 %
+    N 240: perimeter 5.54298 exact 5.57080 error -0.499 %
+== 8. Plume
+  p0 300 bar, pa 1 bar: sonic-orifice Mach disk at 11.6 diameters
+  p0 300 bar, pa 0.01 bar: sonic-orifice Mach disk at 116.0 diameters
+  p0 80 bar, pa 1 bar: sonic-orifice Mach disk at 6.0 diameters
+== 9. GCI worked example, r=2
+  p 1.786, extrapolated 0.97130, GCI fine 0.103 %, coarse 0.356 %, ratio test 1.002

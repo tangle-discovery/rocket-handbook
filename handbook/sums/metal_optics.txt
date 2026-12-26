@@ -1,0 +1,40 @@
+[optics 1] normal-incidence reflectance, linear sRGB and 8-bit (daylight stood in by 6504 K black body)
+Cu n,k at 550 nm (1.01+2.58j) F0 linear [0.926 0.627 0.52 ] sRGB [247, 207, 191]
+Ni n,k at 550 nm (1.92+3.62j) F0 linear [0.695 0.642 0.561] sRGB [217, 210, 197]
+Fe n,k at 550 nm (2.95+2.93j) F0 linear [0.529 0.514 0.494] sRGB [192, 190, 186]
+Cr n,k at 550 nm (3.18+3.33j) F0 linear [0.55  0.556 0.554] sRGB [196, 197, 196]
+Ti n,k at 550 nm (2.54+3.43j) F0 linear [0.618 0.58  0.542] sRGB [206, 200, 194]
+[optics 2] oxide film colour at normal incidence, 8-bit sRGB against thickness in nm; bulk constants for a thin thermal film are a guess
+Cu2O on Cu 0:[247, 207, 191] 10:[243, 189, 160] 20:[235, 157, 102] 30:[221, 114, 68] 40:[204, 112, 129] 50:[204, 153, 172] 60:[217, 184, 194] 80:[235, 211, 204] 100:[242, 216, 179] 120:[246, 201, 85] 150:[236, 97, 164]
+Fe2O3 on Fe 0:[192, 190, 186] 10:[166, 155, 150] 20:[109, 104, 126] 30:[19, 99, 136] 40:[96, 135, 151] 50:[154, 161, 159] 60:[184, 173, 159] 80:[203, 165, 148] 100:[176, 133, 149] 120:[91, 136, 155] 150:[157, 160, 150]
+TiO2 on Ti 0:[206, 200, 194] 10:[196, 185, 165] 20:[179, 155, 98] 30:[149, 98, 35] 40:[96, 50, 132] 50:[51, 112, 183] 60:[107, 162, 203] 80:[183, 203, 203] 100:[207, 210, 149] 120:[221, 184, 75] 150:[177, 78, 203]
+[optics 3] thermal luminance, cd/m2, emissivity 1
+900 K 0.202
+1100 K 23.1
+1300 K 652
+1500 K 7.78e+03
+1800 K 1.18e+05
+2320 K 2.59e+06
+2600 K 8.3e+06
+3000 K 3.03e+07
+3500 K 1.02e+08
+sunlit white paper at 100 klx, 80 %: 25465
+[optics 4] liquid alumina, Kuzmin fit as printed in the 2025 paper
+T 2400 lam 0.55 n 1.821 k 1.88e-03 abs coef /m 4.30e+04 ; thickness for 1-exp(-ax)=0.5: 16.1 um
+T 2400 lam 1.0 n 1.819 k 2.82e-03 abs coef /m 3.55e+04 ; thickness for 1-exp(-ax)=0.5: 19.5 um
+T 2400 lam 3.0 n 1.778 k 6.16e-03 abs coef /m 2.58e+04 ; thickness for 1-exp(-ax)=0.5: 26.9 um
+T 2800 lam 0.55 n 1.833 k 3.69e-03 abs coef /m 8.44e+04 ; thickness for 1-exp(-ax)=0.5: 8.2 um
+T 2800 lam 1.0 n 1.831 k 4.73e-03 abs coef /m 5.95e+04 ; thickness for 1-exp(-ax)=0.5: 11.7 um
+T 2800 lam 3.0 n 1.79 k 8.44e-03 abs coef /m 3.53e+04 ; thickness for 1-exp(-ax)=0.5: 19.6 um
+T 3200 lam 0.55 n 1.845 k 7.25e-03 abs coef /m 1.66e+05 ; thickness for 1-exp(-ax)=0.5: 4.2 um
+T 3200 lam 1.0 n 1.843 k 7.93e-03 abs coef /m 9.96e+04 ; thickness for 1-exp(-ax)=0.5: 7.0 um
+T 3200 lam 3.0 n 1.802 k 1.16e-02 abs coef /m 4.84e+04 ; thickness for 1-exp(-ax)=0.5: 14.3 um
+[optics 5] facet count for a circle of diameter D so the sagitta is under half a pixel
+D 1800 mm, pixel 1.0 mm -> 95 segments
+D 300 mm, pixel 0.2 mm -> 87 segments
+D 12 mm, pixel 0.05 mm -> 35 segments
+triangles at one per 4 pixels: 1440p 921600 phone 1170x2532 at .66 scale 322609
+[optics 6] exposure: EV range from sunlit paper 25,000 cd/m2 to each luminance, stops
+carbon at 2000 K e .85 3.95e+05 cd/m2 4.0 stops
+nickel skirt 1300 K e .8 521 cd/m2 -5.6 stops
+nickel skirt 1100 K e .8 18.5 cd/m2 -10.4 stops

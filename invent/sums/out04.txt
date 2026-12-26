@@ -1,0 +1,26 @@
+--- booster-sized: total impulse of four separation motors of 20,000 lbf for 0.8 s
+impulse kN s 285
+1.2 m, min wall 1.0 mm {'mp': 120.958, 'r_mm': 85.411, 't_mm': 1.665, 'case': 30.409, 'ins': 2.913, 'noz': 10.8, 'brk': 4.998, 'inert': 49.121, 'frac': 0.711, 'F': 355857.6, 'dt_mm': 31.859}
+1.2 m, min wall 2.0 mm {'mp': 120.958, 'r_mm': 85.411, 't_mm': 2.0, 'case': 36.528, 'ins': 2.913, 'noz': 10.8, 'brk': 5.916, 'inert': 56.157, 'frac': 0.683, 'F': 355857.6, 'dt_mm': 31.859}
+2.4 m, min wall 1.0 mm {'mp': 120.958, 'r_mm': 60.395, 't_mm': 1.116, 'case': 28.823, 'ins': 4.12, 'noz': 10.8, 'brk': 4.941, 'inert': 48.684, 'frac': 0.713, 'F': 355857.6, 'dt_mm': 31.859}
+2.4 m, min wall 2.0 mm {'mp': 120.958, 'r_mm': 60.395, 't_mm': 2.0, 'case': 51.658, 'ins': 4.12, 'noz': 10.8, 'brk': 8.367, 'inert': 74.945, 'frac': 0.617, 'F': 355857.6, 'dt_mm': 31.859}
+3.7 m, min wall 1.0 mm {'mp': 120.958, 'r_mm': 48.641, 't_mm': 1.0, 'case': 32.07, 'ins': 5.116, 'noz': 10.8, 'brk': 5.578, 'inert': 53.564, 'frac': 0.693, 'F': 355857.6, 'dt_mm': 31.859}
+3.7 m, min wall 2.0 mm {'mp': 120.958, 'r_mm': 48.641, 't_mm': 2.0, 'case': 64.14, 'ins': 5.116, 'noz': 10.8, 'brk': 10.388, 'inert': 90.444, 'frac': 0.572, 'F': 355857.6, 'dt_mm': 31.859}
+5.0 m, min wall 1.0 mm {'mp': 120.958, 'r_mm': 41.843, 't_mm': 1.0, 'case': 37.281, 'ins': 5.947, 'noz': 10.8, 'brk': 6.484, 'inert': 60.512, 'frac': 0.667, 'F': 355857.6, 'dt_mm': 31.859}
+5.0 m, min wall 2.0 mm {'mp': 120.958, 'r_mm': 41.843, 't_mm': 2.0, 'case': 74.562, 'ins': 5.947, 'noz': 10.8, 'brk': 12.076, 'inert': 103.385, 'frac': 0.539, 'F': 355857.6, 'dt_mm': 31.859}
+--- small launcher stage: 1.2 m, 950 kg spent stage to 2.5 m/s
+{'mp': 1.009, 'r_mm': 7.801, 't_mm': 0.8, 'case': 1.335, 'ins': 0.266, 'noz': 1.92, 'brk': 0.24, 'inert': 3.761, 'frac': 0.212, 'F': 5937.5, 'dt_mm': 6.599}
+{'mp': 1.009, 'r_mm': 7.801, 't_mm': 1.5, 'case': 2.502, 'ins': 0.266, 'noz': 1.92, 'brk': 0.415, 'inert': 5.104, 'frac': 0.165, 'F': 5937.5, 'dt_mm': 6.599}
+--- one out: moment as a share of F*R
+4 separate motors, one dead: moment 0.25  axial loss 0.25 | ring, one hole blocked: moment 0.3333 at constant pressure p rises by 1.557
+8 separate motors, one dead: moment 0.125  axial loss 0.125 | ring, one hole blocked: moment 0.1429 at constant pressure p rises by 1.228
+24 separate motors, one dead: moment 0.0417  axial loss 0.042 | ring, one hole blocked: moment 0.0435 at constant pressure p rises by 1.068
+ring N 8 one hole shut: pressure x1.228 thrust x1.075 moment/FR 0.1535
+ring N 16 one hole shut: pressure x1.104 thrust x1.035 moment/FR 0.0690
+ring N 24 one hole shut: pressure x1.068 thrust x1.023 moment/FR 0.0445
+ring N 32 one hole shut: pressure x1.050 thrust x1.017 moment/FR 0.0328
+ring 1.2 m: first gas tone round the ring 279 Hz; time for a pressure wave half way round 1.8 ms; four start points 0.45 ms
+ring 3.7 m: first gas tone round the ring 90 Hz; time for a pressure wave half way round 5.54 ms; four start points 1.38 ms
+tilt: 950 kg stage, Iyy = m(3R^2+L^2)/12 with L 10 m; four motors one dead for 0.4 s
+4 motors one dead tilt rate 2.55 deg/s, lateral recontact time through 1.0 m of nested bell and 25 mm gap
+ring 16 one shut tilt rate 0.64 deg/s, lateral recontact time through 1.0 m of nested bell and 25 mm gap

@@ -1,0 +1,31 @@
+--- A: self-pumping, 25.8 kN vacuum
+Pc 12 bar Isp 358 s mdot 7.36 (fuel 1.94 ox 5.42) Dt 116 mm De(150) 1.42 m
+   Lc 0.25 to eps 10: heat 1.80 MW, peak 11.4 MW/m2, area 0.48 m2
+   Lc 0.25 to eps 30: heat 2.21 MW, peak 11.4 MW/m2, area 1.10 m2
+   Lc 0.4 to eps 10: heat 2.22 MW, peak 11.4 MW/m2, area 0.57 m2
+   Lc 0.4 to eps 30: heat 2.62 MW, peak 11.4 MW/m2, area 1.20 m2
+   loop C3H8 hokkaido: need 17 bar -> q 156 kJ/kg, Tj 380 K, m 5, p3 19 bar, T3 173 K, heat 0.30 MW
+   loop C3H8 good: need 17 bar -> q 114 kJ/kg, Tj 420 K, m 8, p3 19 bar, T3 152 K, heat 0.22 MW
+   loop O2 hokkaido: need 17 bar -> q 63 kJ/kg, Tj 135 K, m 3.5, p3 20 bar, T3 101 K, heat 0.34 MW
+   loop O2 good: need 17 bar -> q 44 kJ/kg, Tj 200 K, m 7, p3 19 bar, T3 90 K, heat 0.24 MW
+Pc 18 bar Isp 359 s mdot 7.32 (fuel 1.88 ox 5.44) Dt 95 mm De(150) 1.16 m
+   Lc 0.25 to eps 10: heat 1.92 MW, peak 16.9 MW/m2, area 0.34 m2
+   Lc 0.25 to eps 30: heat 2.33 MW, peak 16.9 MW/m2, area 0.75 m2
+   Lc 0.4 to eps 10: heat 2.43 MW, peak 16.9 MW/m2, area 0.42 m2
+   Lc 0.4 to eps 30: heat 2.83 MW, peak 16.9 MW/m2, area 0.83 m2
+   loop C3H8 hokkaido: need 26 bar -> q 203 kJ/kg, Tj 420 K, m 4, p3 28 bar, T3 195 K, heat 0.38 MW
+   loop C3H8 good: need 26 bar -> q 145 kJ/kg, Tj 420 K, m 6, p3 28 bar, T3 167 K, heat 0.27 MW
+   loop O2 hokkaido: need 26 bar -> None
+   loop O2 good: need 26 bar -> q 56 kJ/kg, Tj 165 K, m 4.5, p3 28 bar, T3 97 K, heat 0.31 MW
+--- B: spinning ring, 25.8 kN vacuum, LOX/propane, Pc 70 bar
+N 3: Isp 363 mdot 7.24 Dt 27.8 mm De(150) 340 mm heat 2.59 MW peak 66 MW/m2; if oxygen takes it all dh 478 kJ/kg; if fuel 1433 kJ/kg
+N 6: Isp 363 mdot 7.24 Dt 19.6 mm De(150) 240 mm heat 3.38 MW peak 71 MW/m2; if oxygen takes it all dh 622 kJ/kg; if fuel 1865 kJ/kg
+N 8: Isp 363 mdot 7.24 Dt 17.0 mm De(150) 208 mm heat 3.80 MW peak 73 MW/m2; if oxygen takes it all dh 699 kJ/kg; if fuel 2098 kJ/kg
+N 12: Isp 363 mdot 7.24 Dt 13.9 mm De(150) 170 mm heat 4.52 MW peak 76 MW/m2; if oxygen takes it all dh 832 kJ/kg; if fuel 2497 kJ/kg
+rim speed for 105 bar with propane 92 K: 170 m/s; self hoop stress of a thin ring: Inconel 718 237 MPa, Ti-6Al-4V 128 MPa
+rim speed for 105 bar with oxygen 66 K: 129 m/s; self hoop stress of a thin ring: Inconel 718 137 MPa, Ti-6Al-4V 74 MPa
+rim speed for 105 bar with methane 111 K: 222 m/s; self hoop stress of a thin ring: Inconel 718 405 MPa, Ti-6Al-4V 219 MPa
+rim speed for 105 bar with RP-1: 161 m/s; self hoop stress of a thin ring: Inconel 718 212 MPa, Ti-6Al-4V 115 MPa
+u 170.0 r 0.35: 4638 rpm, 8420 g; cant 2.74 deg; pump power 209 kW; oxygen rim pressure 181 bar; 2.5 kg chamber pulls 206 kN; droplet 30 um drift 52 m/s
+spin energy 318 kJ, angular momentum 1309 N m s, gimbal torque at 5 deg/s 114 N m
+self start from 5 bar tank, 3.6 deg cant, no starter: 19 s to 98 % speed

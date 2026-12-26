@@ -1,0 +1,6 @@
+encyclopedia rows 163 {'isp': 136, 'thrust': 163, 'pc': 97, 'mass': 105, 'tw': 71, 'of': 53}
+of which active or retired 117
+all four of Isp, thrust, chamber pressure, mass: 79
+catalogue motors 61
+NASA small-spacecraft rows 181
+total rows 405

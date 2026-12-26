@@ -1,0 +1,64 @@
+liquid engines with Isp, thrust, mass: 79
+mass model thrust only: n=68 leave-one-out rms 54 %  median 35 %  90th 103 %  coeffs [7.202, 0.739]
+mass model 6-term: n=68 leave-one-out rms 50 %  median 37 %  90th 102 %  coeffs [6.856, 0.825, -0.38, 0.291, 0.537, -0.354]
+  lightest vs model [('Kestrel', -59), ('RD-275 14Д14', -54), ('TR-201', -51), ('RD-276, 14Д1', -50)]  heaviest [('RD-8, 11D513', 73), ('RS-68A', 105), ('RD-869 15D30', 194), ('RD-864 15D17', 203)]
+solid motors 42 non-dominated with 1..7 axes: [1, 5, 15, 32, 33, 40, 40]  with 2 % epsilon: [1, 11, 22, 38, 39, 41, 41]
+pressure weight of the climb 0.373 (burn 168 s, height 90 km, speed 1869 m/s)
+FIRST STAGE: rank name  Isp_eff  stack fraction  tank  engine
+ 1 RS-25                  LH2 / LOX    420.1 0.3392 0.0320 0.0242  T/W 66
+ 2 LE-7A                  LH2 / LOX    400.7 0.3200 0.0316 0.0264  T/W 62
+ 3 Vulcain HM-60          LH2 / LOX    396.8 0.3199 0.0331 0.0214  T/W 87
+ 4 RS-68A                 LH2 / LOX    392.7 0.3117 0.0317 0.0272  T/W 54
+ 5 Vulcain 2              LH2 / LOX    387.6 0.3078 0.0336 0.0244  T/W 77
+ 6 YF-77                  LH2 / LOX    386.4 0.3051 0.0336 0.0259  T/W 68
+ 7 Raptor                 CH4 / LOX    341.4 0.3009 0.0107 0.0076  T/W 184
+ 8 HM7A                   LH2 / LOX    392.6 0.2910 0.0352 0.0443  T/W 42
+ 9 HM7B                   LH2 / LOX    395.2 0.2896 0.0351 0.0482  T/W 40
+10 RD-193                 RP-1 / LOX   327.7 0.2827 0.0089 0.0126  T/W 112
+11 RD-181                 RP-1 / LOX   329.0 0.2822 0.0089 0.0146  T/W 97
+12 RD-191                 RP-1 / LOX   327.7 0.2807 0.0089 0.0146  T/W 97
+13 RD-171M, 11Д520        RP-1 / LOX   326.9 0.2780 0.0089 0.0163  T/W 87
+14 RD-17011Д521           RP-1 / LOX   326.9 0.2780 0.0089 0.0163  T/W 87
+15 RD-180                 RP-1 / LOX   328.5 0.2780 0.0089 0.0183  T/W 77
+16 NK-33A (AJ26-62), 11Д1 RP-1 / LOX   318.3 0.2743 0.0091 0.0103  T/W 140
+17 RD-2708Д420            N2O4 / UDMH  314.2 0.2741 0.0080 0.0069  T/W 203
+18 RD-801                 RP-1 / LOX   322.8 0.2724 0.0090 0.0173  T/W 84
+19 RD-870                 RP-1 / LOX   325.6 0.2708 0.0089 0.0222  T/W 66
+20 RD-810                 RP-1 / LOX   321.9 0.2697 0.0090 0.0190  T/W 77
+21 SCE-200                RP-1 / LOX   321.6 0.2694 0.0090 0.0189  T/W 77
+22 YF-100                 RP-1 / LOX   322.0 0.2685 0.0090 0.0203  T/W 71
+23 RS-84                  RP-1 / LOX   316.9 0.2647 0.0091 0.0183  T/W 76
+24 RD-264 11Д119          N2O4 / UDMH  308.7 0.2635 0.0080 0.0110  T/W 128
+25 RD-275 14Д14           N2O4 / UDMH  305.2 0.2622 0.0081 0.0082  T/W 175
+26 RD-276, 14Д14М         N2O4 / UDMH  305.4 0.2621 0.0081 0.0085  T/W 167
+27 Merlin 1C              RP-1 / LOX   300.2 0.2540 0.0094 0.0091  T/W 157
+28 RD-107A, 14Д22         RP-1 / LOX   299.0 0.2452 0.0094 0.0166  T/W 95
+29 RD-108A, 14Д21         RP-1 / LOX   297.1 0.2422 0.0094 0.0173  T/W 87
+30 J-2                    LH2 / LOX    338.5 0.2421 0.0362 0.0377  T/W 73
+31 F-1A                   RP-1 / LOX   290.7 0.2371 0.0096 0.0144  T/W 102
+32 RD-118 11Д512          RP-1 / LOX   292.7 0.2370 0.0095 0.0171  T/W 93
+33 RD-117 11Д511          RP-1 / LOX   292.5 0.2358 0.0095 0.0180  T/W 91
+34 F-1                    RP-1 / LOX   288.7 0.2332 0.0096 0.0158  T/W 94
+35 RS-27A                 RP-1 / LOX   284.5 0.2281 0.0097 0.0156  T/W 99
+36 RD-855 8D68M           N2O4 / UDMH  277.8 0.2221 0.0088 0.0143  T/W 105
+37 RD-869 15D300          N2O4 / UDMH  309.0 0.1481 0.0085 0.1264  T/W 11
+38 RD-864 15D177          N2O4 / UDMH  304.9 0.1394 0.0085 0.1302  T/W 10
+best Isp_vac: ['RS-25', 'HM7B', 'HM7A']  best T/W: ['RD-2708Д420', 'Raptor', 'RD-275 14Д14']
+UPPER STAGE 25 t at ignition, 4,300 m/s + gravity loss
+   RL10B-2                  payload   8056 kg  Isp 465.5 mass 301 F 110 kN
+   Vinci                    payload   8002 kg  Isp 457.0 mass 280 F 180 kN
+   RL10A-4-2                payload   7809 kg  Isp 451.0 mass 168 F 99 kN
+   RL10C-1                  payload   7772 kg  Isp 450.0 mass 191 F 102 kN
+   RD-56 (KVD-1) 11Д56У     payload   7763 kg  Isp 462.0 mass 282 F 70 kN
+   LE-5A                    payload   7751 kg  Isp 452.0 mass 242 F 122 kN
+   LE-5                     payload   7722 kg  Isp 450.0 mass 245 F 103 kN
+   LE-5B-3                  payload   7638 kg  Isp 447.0 mass 269 F 137 kN
+   LE-5B                    payload   7638 kg  Isp 447.0 mass 269 F 137 kN
+   YF-75D                   payload   7537 kg  Isp 442.6 mass 265 F 88 kN
+   CE-7.5                   payload   7463 kg  Isp 454.0 mass 445 F 74 kN
+   HM7B                     payload   7423 kg  Isp 446.0 mass 165 F 65 kN
+KICK: payload / loaded motor mass
+  dv 1800 [('STAR 48GXV', 1.044), ('STAR 48B', 1.026), ('STAR 48A', 1.022), ('STAR 48BV', 1.006), ('STAR 31', 1.004)] worst [('STAR 3', -0.166), ('STAR 3A', -0.751)]
+  dv 4000 [('STAR 48B', 0.256), ('STAR 48A', 0.256), ('STAR 48GXV', 0.252), ('STAR 48B', 0.248), ('STAR 48A', 0.246)] worst [('STAR 3', -0.47), ('STAR 3A', -0.837)]
+ONE SECOND: impulse delivered in the first second / loaded mass, m/s
+   [('STAR 3', 1037), ('BSM (wet 167 lb)', 882), ('STAR 5D', 528), ('STAR 5CB', 447), ('STAR 5C', 430), ('STAR 8', 418)]

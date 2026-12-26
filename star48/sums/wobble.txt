@@ -1,0 +1,63 @@
+t  a[m/s2] sigma l  l(sigma Om)^2  Om^2 R_dome  a/(Om^2 R)
+  0  19.9 0.276 1.36   3.0  17.9 1.11
+ 20  20.9 0.305 1.49   4.0  17.9 1.17
+ 40  29.9 0.338 1.64   5.5  18.1 1.65
+ 55  38.6 0.370 1.79   7.3  18.4 2.10
+ 70  46.5 0.415 2.00  10.4  18.8 2.47
+ 85  54.1 0.494 2.26  17.2  19.3 2.80
+A: nutation-mode growth 1/s at t=80, sigma*Om=2.56 rad/s, for pool frequency q0 (inertial) and slag mass; c=0.3/s
+    0.5 kg: q1.5:+0.382  q2.0:+0.274  q2.4:+0.257  q2.6:+0.244  q2.8:+0.192  q3.0:+0.143  q3.4:+0.098  q4.0:+0.059  q6.0:-0.000  q9.0:-0.000
+    2.5 kg: q1.5:+0.416  q2.0:+0.397  q2.4:+0.421  q2.6:+0.401  q2.8:+0.353  q3.0:+0.266  q3.4:+0.116  q4.0:+0.063  q6.0:-0.001  q9.0:-0.000
+    5.0 kg: q1.5:+0.509  q2.0:+0.553  q2.4:+0.551  q2.6:+0.525  q2.8:+0.478  q3.0:+0.403  q3.4:+0.157  q4.0:+0.067  q6.0:-0.001  q9.0:-0.000
+   13.0 kg: q1.5:+0.890  q2.0:+0.874  q2.4:+0.828  q2.6:+0.790  q2.8:+0.738  q3.0:+0.669  q3.4:+0.448  q4.0:+0.087  q6.0:-0.003  q9.0:-0.000
+  thrust off (a=0), stiff wall spring q0=9 :  ['0.5kg +0.00001', '2.5kg +0.00003', '13kg +0.00013']  thrust on: ['0.5kg -0.00002', '2.5kg -0.00008', '13kg -0.00040']
+  smallest slag that gives net +0.33/s (0.2 seen + jet damping) at exact resonance: 2.4000000000000004 kg
+B nonlinear growth 1/s (10 kg, c=1/s): thrust on, stiff -0.00109 (linear -0.00103); thrust off, stiff 0.00025 (linear 0.00034); thrust on, at resonance 0.689 (linear 0.711)
+C shallow-water pool: slag kg -> nutation-mode growth 1/s | fastest-growing mode of all | depth mm, shoreline r
+  t=40 a=30
+      0.3 kg -0.0000 | -0.0000 at -3.58 rad/s (nutation -3.58) | 4.9 mm, 0.20-0.23 m
+      1.0 kg -0.0001 | -0.0001 at -3.58 rad/s (nutation -3.58) | 9.1 mm, 0.20-0.25 m
+      2.5 kg -0.0005 | -0.0005 at -3.59 rad/s (nutation -3.58) | 14.5 mm, 0.20-0.28 m
+      5.0 kg -0.0033 | -0.0033 at -3.62 rad/s (nutation -3.58) | 20.8 mm, 0.20-0.30 m
+     10.0 kg -0.0201 | -0.0201 at -3.48 rad/s (nutation -3.58) | 29.8 mm, 0.20-0.34 m
+     20.0 kg -0.0042 | -0.0042 at -3.56 rad/s (nutation -3.58) | 42.9 mm, 0.20-0.37 m
+  t=55 a=39
+      0.3 kg -0.0001 | -0.0001 at -3.43 rad/s (nutation -3.43) | 5.6 mm, 0.20-0.23 m
+      1.0 kg -0.0004 | -0.0004 at -3.44 rad/s (nutation -3.43) | 10.3 mm, 0.20-0.25 m
+      2.5 kg -0.0049 | -0.0049 at -3.48 rad/s (nutation -3.43) | 16.4 mm, 0.20-0.27 m
+      5.0 kg -0.0135 | -0.0135 at -3.36 rad/s (nutation -3.43) | 23.3 mm, 0.20-0.30 m
+     10.0 kg -0.0034 | -0.0034 at -3.41 rad/s (nutation -3.43) | 33.3 mm, 0.20-0.32 m
+     20.0 kg -0.0020 | -0.0020 at -3.44 rad/s (nutation -3.43) | 47.8 mm, 0.20-0.36 m
+  t=70 a=47
+      0.3 kg -0.0002 | -0.0002 at -3.23 rad/s (nutation -3.22) | 5.9 mm, 0.20-0.23 m
+      1.0 kg -0.0024 | -0.0024 at -3.25 rad/s (nutation -3.22) | 10.9 mm, 0.20-0.25 m
+      2.5 kg -0.0142 | -0.0142 at -3.14 rad/s (nutation -3.22) | 17.3 mm, 0.20-0.27 m
+      5.0 kg -0.0036 | -0.0036 at -3.19 rad/s (nutation -3.22) | 24.7 mm, 0.20-0.29 m
+     10.0 kg -0.0021 | -0.0021 at -3.22 rad/s (nutation -3.22) | 35.2 mm, 0.20-0.32 m
+     20.0 kg -0.0017 | -0.0017 at -3.27 rad/s (nutation -3.22) | 50.3 mm, 0.20-0.36 m
+  t=80 a=51
+      0.3 kg -0.0005 | -0.0005 at -3.01 rad/s (nutation -3.00) | 6.1 mm, 0.20-0.23 m
+      1.0 kg -0.0163 | -0.0163 at -3.09 rad/s (nutation -3.00) | 11.1 mm, 0.20-0.24 m
+      2.5 kg -0.0048 | -0.0048 at -2.96 rad/s (nutation -3.00) | 17.7 mm, 0.20-0.27 m
+      5.0 kg -0.0024 | -0.0024 at -2.99 rad/s (nutation -3.00) | 25.2 mm, 0.20-0.29 m
+     10.0 kg -0.0018 | -0.0018 at -3.02 rad/s (nutation -3.00) | 36.0 mm, 0.20-0.32 m
+     20.0 kg -0.0017 | -0.0017 at -3.10 rad/s (nutation -3.00) | 51.4 mm, 0.20-0.35 m
+  grid check n via c: 5 kg t=80 c=.03 -0.0007 c=.1 -0.0024 c=.5 -0.0117
+D Kelvin m=1 n=1 closed cylinder, nu/Om; +1 = retrograde (the nutation sense), -1 = prograde
+  t= 0 b=2.06 need 0.724  modes [(1, np.float64(0.472)), (-1, np.float64(0.337))]
+  t=10 b=1.16 need 0.710  modes [(1, np.float64(0.439)), (1, np.float64(0.868)), (-1, np.float64(0.337)), (-1, np.float64(0.556))]
+  t=20 b=1.07 need 0.695  modes [(1, np.float64(0.318)), (1, np.float64(0.477)), (1, np.float64(0.938)), (-1, np.float64(0.365)), (-1, np.float64(0.593))]
+  t=30 b=1.00 need 0.679  modes [(1, np.float64(0.337)), (1, np.float64(0.509)), (1, np.float64(0.994)), (-1, np.float64(0.388)), (-1, np.float64(0.626))]
+  t=40 b=0.95 need 0.662  modes [(1, np.float64(0.355)), (1, np.float64(0.537)), (1, np.float64(1.041)), (-1, np.float64(0.407)), (-1, np.float64(0.654))]
+  t=50 b=0.94 need 0.641  modes [(1, np.float64(0.36)), (1, np.float64(0.542)), (1, np.float64(1.05)), (-1, np.float64(0.411)), (-1, np.float64(0.658))]
+  t=60 b=0.99 need 0.617  modes [(1, np.float64(0.341)), (1, np.float64(0.514)), (1, np.float64(1.003)), (-1, np.float64(0.388)), (-1, np.float64(0.635))]
+  t=70 b=1.04 need 0.585  modes [(1, np.float64(0.327)), (1, np.float64(0.491)), (1, np.float64(0.961)), (-1, np.float64(0.374)), (-1, np.float64(0.607))]
+  t=80 b=1.09 need 0.539  modes [(1, np.float64(0.309)), (1, np.float64(0.467)), (1, np.float64(0.919)), (-1, np.float64(0.355)), (-1, np.float64(0.584))]
+E robustness of C at t=80, nutation-mode growth 1/s
+  vehicle 1000 kg a=63: ['1.0kg -0.0114', '5.0kg -0.0015', '13.0kg -0.0013']
+  vehicle 1500 kg a=43: ['1.0kg -0.0046', '5.0kg -0.0039', '13.0kg -0.0023']
+  arm 1.6 m: ['1.0kg -0.0156', '5.0kg -0.0020', '13.0kg -0.0014']
+  arm 2.6 m: ['1.0kg -0.0165', '5.0kg -0.0027', '13.0kg -0.0020']
+  sign test, 5 kg: sweep thrust acceleration a; predicted sign change at l(sigma Om)^2 = 14.2 ['a=22: -0.00194', 'a=25: -0.00803', 'a=30: -0.02281', 'a=51: -0.00247']
+  sign test A (stiff pendulum q0=9), a sweep: ['a=0: +0.000056', 'a=5: +0.000035', 'a=10: +0.000015', 'a=13: +0.000002', 'a=14: -0.000002', 'a=16: -0.000010', 'a=20: -0.000026', 'a=51: -0.000155']
+timeout 100 python3 -u wobble.py  4.36s user 0.07s system 32% cpu 13.774 total

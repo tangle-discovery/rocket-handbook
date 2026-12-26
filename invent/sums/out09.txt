@@ -1,0 +1,16 @@
+one motor: impulse 82.1 kN s, fuel 34.8 kg, dead 34.2 kg, impulse per installed kg 1191 m/s, Isp 240.6 s
+four: impulse 328 kN s fuel 139 dead 137 kg total 276
+2.4 m aluminium 7075-T73: tube r 66 mm wall 3.7 mm case 32 liner 7 nozzles 34 (24 x 32.4 mm) dead 88 kg; impulse per installed kg 1445 m/s; dead share of four motors 0.65
+2.4 m steel 300M-class: tube r 66 mm wall 1.5 mm case 37 liner 7 nozzles 34 (24 x 32.4 mm) dead 93 kg; impulse per installed kg 1413 m/s; dead share of four motors 0.68
+2.4 m Ti-6Al-4V: tube r 66 mm wall 1.8 mm case 25 liner 7 nozzles 34 (24 x 32.4 mm) dead 79 kg; impulse per installed kg 1508 m/s; dead share of four motors 0.58
+3.7 m aluminium 7075-T73: tube r 53 mm wall 3.0 mm case 32 liner 9 nozzles 34 (24 x 32.4 mm) dead 89 kg; impulse per installed kg 1437 m/s; dead share of four motors 0.65
+3.7 m steel 300M-class: tube r 53 mm wall 1.5 mm case 45 liner 9 nozzles 34 (24 x 32.4 mm) dead 106 kg; impulse per installed kg 1339 m/s; dead share of four motors 0.78
+3.7 m Ti-6Al-4V: tube r 53 mm wall 1.8 mm case 31 liner 9 nozzles 34 (24 x 32.4 mm) dead 88 kg; impulse per installed kg 1446 m/s; dead share of four motors 0.64
+5.0 m aluminium 7075-T73: tube r 46 mm wall 2.5 mm case 32 liner 11 nozzles 34 (24 x 32.4 mm) dead 91 kg; impulse per installed kg 1429 m/s; dead share of four motors 0.66
+5.0 m steel 300M-class: tube r 46 mm wall 1.5 mm case 53 liner 11 nozzles 34 (24 x 32.4 mm) dead 117 kg; impulse per installed kg 1283 m/s; dead share of four motors 0.86
+5.0 m Ti-6Al-4V: tube r 46 mm wall 1.8 mm case 36 liner 11 nozzles 34 (24 x 32.4 mm) dead 96 kg; impulse per installed kg 1398 m/s; dead share of four motors 0.70
+N 12: one hole shut, pressure x1.171, thrust x1.074, moment/(F R) 0.098; four motors one dead .250, eight .125
+N 24: one hole shut, pressure x1.080, thrust x1.035, moment/(F R) 0.045; four motors one dead .250, eight .125
+N 36: one hole shut, pressure x1.053, thrust x1.023, moment/(F R) 0.029; four motors one dead .250, eight .125
+ring gas tones 3.7 m, a 1050 m/s:  [90, 181, 271, 361] Hz; wave half way round 5.5 ms, from four points 1.4 ms
+hidden trap: burning surface needed, m2 4.493253190690179  tube bore surface if a single round hole of half the tube radius

@@ -1,0 +1,16 @@
+thrust kN 73.18  mdot kg/s 16.946  Isp 440.4 s (printed 440.3)
+2.47 in read as a diameter   4.79 in2  C_F = F/(pc At) = 7.123
+2.47 in read as a radius     19.17 in2  C_F = F/(pc At) = 1.781
+text: physical area          19.19 in2  C_F = F/(pc At) = 1.779
+text: effective area         18.85 in2  C_F = F/(pc At) = 1.811
+c* = pc At_eff/mdot = 2385 m/s = 7825 ft/s; printed 7824 "in/sec" = 199 m/s
+throat diameter 125.5 mm, chamber 260.6 mm, exit 980 mm at area ratio 61
+pump shaft power: hydrogen 500 kW, oxygen 80 kW, sum 581 kW
+jacket heat 8.43 MW, mean flux 1.82 MW/m2 over 7,200 in2; share of jet power 5.3 %
+H2 cp implied by jacket: 16.3 kJ/kg/K
+turbine power at that cp: 592 kW
+stage head sum 10.7 km; tip speed 297 m/s; head coefficient first stage 0.58
+specific speed first hydrogen stage (US units) 526
+launch abort motor: propellant x Isp = 1.075 million lbf s; printed "1,046,600 Mlbf-sec"; mean T/W 34
+separation motor: propellant x Isp = 18403 lbf s, printed 18,400; mean T/W 132
+cruise within 1.5x of 0.70: c >= 13121 m/s, Isp >= 1338 s, jet energy 86 MJ/kg; lift-off at T/W 1.2 then needs 77 kW/kg, alpha <= 0.0130 kg/kW

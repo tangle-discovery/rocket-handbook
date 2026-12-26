@@ -1,0 +1,43 @@
+== catalog book-keeping
+48  short 1979 C-C   pmf 0.9446 It/mp 290.8 It/(m0-mb) 289.3 It 5.694 MN.s mdot_avg 23.77 kg/s eps0 39.6 inert spent 10.4 kg F 66.7 kN
+48B short            pmf 0.9417 It/mp 287.9 It/(m0-mb) 286.0 It 5.675 MN.s mdot_avg 23.90 kg/s eps0 39.6 inert spent 13.1 kg F 67.2 kN
+48B long             pmf 0.9387 It/mp 294.2 It/(m0-mb) 292.1 It 5.799 MN.s mdot_avg 23.90 kg/s eps0 54.9 inert spent 14.4 kg F 68.6 kN
+48BV                 pmf 0.9286 It/mp 294.2 It/(m0-mb) 291.9 It 5.799 MN.s mdot_avg 23.90 kg/s eps0 54.7 inert spent 16.0 kg F 68.6 kN
+nozzle 39 lbm (1979 2-D C-C) -> 81.2 lbm (48B short, C-Ph): +19.1 kg; Isp_eff -3.3 s
+long nozzle, payload 1100 kg: dv C-C era 2825, 48B 2806 m/s
+long nozzle, payload 1250 kg: dv C-C era 2619, 48B 2603 m/s
+== ballistics table (AFRPL TR-86-072 table 2)
+integral mdot 0-85 s = 2063 kg (loaded 2010 kg)
+c* = P A/mdot ft/s: min 5007 mean 5010 max 5012 (sheet 5120)
+throat radius 1.990 -> 2.267 in: +7.05 mm, mean 0.0829 mm/s; mean area 14.30 in2 ; eps long 54.8 -> 42.2
+burn law .282(P/1000)^.3 vs table at 600 psi: 0.2419 vs .24
+ t   Om    I0   I1  sigma  |lam|/Om  R_ft  Ro=Vb/(R Om)  Ro_table  P*A(kN)
+  0 5.375   587  2124 0.276 0.724 0.62 2.61 3.79 29.3
+  5 5.372   583  2058 0.283 0.717 0.75 2.02 2.78 32.7
+ 10 5.371   578  1990 0.290 0.710 0.87 1.71 0.94 34.4
+ 15 5.371   571  1919 0.298 0.702 0.98 1.62 0.78 32.0
+ 20 5.374   563  1846 0.305 0.695 1.07 1.44 0.67 33.7
+ 25 5.379   554  1770 0.313 0.687 1.16 1.28 0.57 36.1
+ 30 5.385   543  1692 0.321 0.679 1.24 1.24 0.49 34.9
+ 35 5.394   531  1612 0.329 0.671 1.32 1.12 0.43 37.3
+ 40 5.404   517  1529 0.338 0.662 1.40 1.04 0.38 38.5
+ 45 5.416   502  1443 0.348 0.652 1.48 0.97 0.34 39.7
+ 50 5.431   486  1356 0.359 0.641 1.56 0.91 0.32 41.0
+ 55 5.447   468  1265 0.370 0.630 1.65 0.86 0.32 41.6
+ 60 5.465   449  1173 0.383 0.617 1.75 0.83 0.32 40.9
+ 65 5.485   428  1077 0.398 0.602 1.86 0.78 0.32 40.8
+ 70 5.507   406   980 0.415 0.585 1.90 0.80 0.31 38.6
+ 75 5.531   383   880 0.435 0.565 1.90 0.82 0.31 37.7
+ 80 5.557   358   777 0.461 0.539 1.90 0.84 0.31 36.8
+ 85 5.585   332   672 0.494 0.506 1.90 0.83 0.31 37.4
+== case
+MEOP 732/1.05  p 697 psi  sphere pR/2t 123 ksi (851 MPa)  cylinder hoop pR/t 247 ksi, vM 214 ksi
+proof          p 732 psi  sphere pR/2t 130 ksi (893 MPa)  cylinder hoop pR/t 259 ksi, vM 224 ksi
+min burst      p 960 psi  sphere pR/2t 170 ksi (1172 MPa)  cylinder hoop pR/t 340 ksi, vM 294 ksi
+ID 634 max     p 634 psi  sphere pR/2t 112 ksi (774 MPa)  cylinder hoop pR/t 224 ksi, vM 194 ksi
+cylinder t for burst at vM=UTS: 0.123 in
+case inner volume 72991 in3; sphere R=24.43 61074; cylinder length to make up 6.36 in; case mass bare .069 sphere+cyl(.128): 103 lbm of 129
+bending decay length sqrt(Rt)/1.285: 1.01 in
+strain at MEOP sphere eps=pR(1-nu)/(2Et): 0.0052; radial growth 3.20 mm
+aft boss blow-off at MEOP on 16 in dia opening: 623 kN
+mean vacuum thrust coefficient, long nozzle: 1.864 vac

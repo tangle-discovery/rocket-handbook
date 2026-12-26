@@ -1,0 +1,12 @@
+[sum 14] shrouded LOX impeller, no hub ring: eye force dp*pi/4*D1^2 with 37.5 MPa and 157 mm = 726 kN; ring diameter error 0.25 mm at 160 mm changes thrust by 2.4 kN
+[sum 15] 31 vanes, 43 blades, 27,000 rpm: vane passing 13950 Hz; 1x31 -> nodal diameter 12; 2x31 -> nodal diameter 19; 3x31 -> nodal diameter 7; 4x31 -> nodal diameter 5
+[sum 16] page budget: 7 MiB = 7340032 bytes; binary behind base64 = 5505024 ; 16 modes x 256 x 128 x 4 fields x 16 bit = 4194304 bytes
+[sum 17] exact GP: n=2,700 factor flops 6.6e+09 memory MB 58.32 ; n=100,000 flops 3.3e+14 memory GB 80.0
+[sum 18] conformal: smallest n for 95% split conformal = 19 ; for 99% = 99
+[sum 19] Neuber, 718-like: S 600 MPa Kt 2.5 -> elastic 1500 MPa; notch strain 1.214 % against 0.833 % elastic
+[sum 20] weld land/hoop: 2219-like not used; case hoop example p 6 MPa R 1.85 m t 12.2 mm -> 910 MPa
+[sum 21] gimbal moment: 200 kN side load at 2.5 m = 500.0 kN m; actuator arm 0.6 m -> 833 kN
+[sum 22] miner with scatter: damage at life factor 4 equals 0.25 ; FAF 1.15 on strain range with exponent -0.6 costs life factor 1.26 ; FAF 1.25 on HCF slope b=-0.09: 11.9
+[sum 23] critical-path: 8 parallel agents with serial share 0.01 speed-up 7.48 ; 32: 24.43
+[sum 23] critical-path: 8 parallel agents with serial share 0.05 speed-up 5.93 ; 32: 12.55
+[sum 23] critical-path: 8 parallel agents with serial share 0.1 speed-up 4.71 ; 32: 7.8
